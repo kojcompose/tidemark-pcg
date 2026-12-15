@@ -1,0 +1,299 @@
+{
+  "runs": [
+    {
+      "workers": 5,
+      "main": 1000,
+      "holdout": 128,
+      "seconds": 140.698
+    },
+    {
+      "workers": 4,
+      "main": 1000,
+      "holdout": 128,
+      "seconds": 158.687
+    }
+  ],
+  "source": {
+    "count": 177,
+    "sha256": "5285045b9518a11807509e4c413206c4c58e310f6a4a7cc6e62115311213d6d3"
+  },
+  "game": "bd82e183a1031e26f0144d858f49fd650fe78a20929a5c97fee63f013ffc0887",
+  "seeds": [
+    "surge-1vfd3sl",
+    "surge-1bpjrsu",
+    "surge-1m8t0br"
+  ],
+  "excludedTimingFields": [
+    "ms",
+    "stageTimes",
+    "p50ms",
+    "p95ms",
+    "maxms",
+    "elapsed",
+    "elapsedSeconds",
+    "threads",
+    "cpu"
+  ],
+  "byteIdentical": 30,
+  "normalizedIdentical": 13,
+  "checks": [
+    {
+      "path": "archive/survey-summary.json",
+      "mode": "json except performance fields",
+      "first": "7a37999969d6bd9bbdd00687c2391df75365562cf7923462194dfba2a849d764",
+      "rerun": "7a37999969d6bd9bbdd00687c2391df75365562cf7923462194dfba2a849d764"
+    },
+    {
+      "path": "archive/survey.json",
+      "mode": "json except performance fields",
+      "first": "66e349484a074f8ca978da0190bebed45b0d214bebc8d5b223a2efffa4121da7",
+      "rerun": "66e349484a074f8ca978da0190bebed45b0d214bebc8d5b223a2efffa4121da7"
+    },
+    {
+      "path": "archive/population.json",
+      "mode": "json except performance fields",
+      "first": "545f8e81947fc61201e3af3a749940348942997e5ac07089fefd697a03363150",
+      "rerun": "545f8e81947fc61201e3af3a749940348942997e5ac07089fefd697a03363150"
+    },
+    {
+      "path": "archive/finalists.json",
+      "mode": "json except performance fields",
+      "first": "3192af3f5ca12a065335829ba6537432ff30d5e91dc951d8efefe332778e3f27",
+      "rerun": "3192af3f5ca12a065335829ba6537432ff30d5e91dc951d8efefe332778e3f27"
+    },
+    {
+      "path": "archive/return-gates.json",
+      "mode": "json except performance fields",
+      "first": "3acf83005d0ace633f21352eaad8d9b8903851670f6d6e72e54d11db7510aab5",
+      "rerun": "3acf83005d0ace633f21352eaad8d9b8903851670f6d6e72e54d11db7510aab5"
+    },
+    {
+      "path": "archive/run.json",
+      "mode": "json except performance fields",
+      "first": "c8b5df9593639d430b546c08e6b12f7982054e1eb831d9f1eb3020852182fdd9",
+      "rerun": "c8b5df9593639d430b546c08e6b12f7982054e1eb831d9f1eb3020852182fdd9"
+    },
+    {
+      "path": "archive/guidance.json",
+      "mode": "bytes",
+      "first": "f0a4134f07b5f788a8deb751d202ac3a23bd1def54a8e99cdc22c9b243555180",
+      "rerun": "f0a4134f07b5f788a8deb751d202ac3a23bd1def54a8e99cdc22c9b243555180"
+    },
+    {
+      "path": "archive/search-log.json",
+      "mode": "bytes",
+      "first": "f5896b7244fa68709561215b7b2d14c0141f5f97d776cb040352ed350a6e00f4",
+      "rerun": "f5896b7244fa68709561215b7b2d14c0141f5f97d776cb040352ed350a6e00f4"
+    },
+    {
+      "path": "cases/index.json",
+      "mode": "json except performance fields",
+      "first": "831e40a2825fc5852ea1c776e7deab1d9b6071e13c0f4adb1752a114c0d5bac9",
+      "rerun": "831e40a2825fc5852ea1c776e7deab1d9b6071e13c0f4adb1752a114c0d5bac9"
+    },
+    {
+      "path": "cases/surge-1vfd3sl/genome.json",
+      "mode": "bytes",
+      "first": "0437dba9821f9e9084582b0cba114e99c038eb435fdfa2ac6a62cc0bc2fdb11d",
+      "rerun": "0437dba9821f9e9084582b0cba114e99c038eb435fdfa2ac6a62cc0bc2fdb11d"
+    },
+    {
+      "path": "cases/surge-1vfd3sl/world.json",
+      "mode": "bytes",
+      "first": "7e94442c7a609cad7d5b019324867457e1b3550da8f70c104a17cdf2673519f2",
+      "rerun": "7e94442c7a609cad7d5b019324867457e1b3550da8f70c104a17cdf2673519f2"
+    },
+    {
+      "path": "cases/surge-1vfd3sl/rejoin.json",
+      "mode": "bytes",
+      "first": "aa972e7d34b8625ee011e32cc82888302f10b249bcf2ab8d28adf9750f419732",
+      "rerun": "aa972e7d34b8625ee011e32cc82888302f10b249bcf2ab8d28adf9750f419732"
+    },
+    {
+      "path": "cases/surge-1vfd3sl/lighting.bin",
+      "mode": "bytes",
+      "first": "d104b08da9c95977d28899ca7edb237f9d10d13562e27a3eaac4c5b18890a708",
+      "rerun": "d104b08da9c95977d28899ca7edb237f9d10d13562e27a3eaac4c5b18890a708"
+    },
+    {
+      "path": "cases/surge-1vfd3sl/expedition.json",
+      "mode": "bytes",
+      "first": "7bab5b3360e73344c2272842414aea9b3eed51024a545c4a0fdbdd9d5e17a017",
+      "rerun": "7bab5b3360e73344c2272842414aea9b3eed51024a545c4a0fdbdd9d5e17a017"
+    },
+    {
+      "path": "cases/surge-1vfd3sl/motions.json",
+      "mode": "bytes",
+      "first": "387fd9594da9ecc0a38ec31e08c3eaa76f16ff22800dc103916294f0e3c88d90",
+      "rerun": "387fd9594da9ecc0a38ec31e08c3eaa76f16ff22800dc103916294f0e3c88d90"
+    },
+    {
+      "path": "cases/surge-1vfd3sl/alternatives.json",
+      "mode": "bytes",
+      "first": "8230a49ae614a5084d405643c5b4e86e8b6ce96b046a3493456eee97c1abde9c",
+      "rerun": "8230a49ae614a5084d405643c5b4e86e8b6ce96b046a3493456eee97c1abde9c"
+    },
+    {
+      "path": "cases/surge-1vfd3sl/replay.json",
+      "mode": "bytes",
+      "first": "ac5b0ef5ed1b22cd66ccab6143175402e5dcb8286a6dda9f2948230133b38493",
+      "rerun": "ac5b0ef5ed1b22cd66ccab6143175402e5dcb8286a6dda9f2948230133b38493"
+    },
+    {
+      "path": "cases/surge-1vfd3sl/raster.json",
+      "mode": "bytes",
+      "first": "cae0536116c56989ed425d963d2099ae3dad6f4279c6cb272c0e3a5e1f041c5c",
+      "rerun": "cae0536116c56989ed425d963d2099ae3dad6f4279c6cb272c0e3a5e1f041c5c"
+    },
+    {
+      "path": "cases/surge-1vfd3sl/validation.json",
+      "mode": "json except performance fields",
+      "first": "6c2c77121c25daaaae7748276b753d27ff1d7a7f801c2db3ab5657f5c774516b",
+      "rerun": "6c2c77121c25daaaae7748276b753d27ff1d7a7f801c2db3ab5657f5c774516b"
+    },
+    {
+      "path": "cases/surge-1vfd3sl/lighting.json",
+      "mode": "json except performance fields",
+      "first": "e5646229f318ca0d255b563681b502994a5f351546687df51ed6f921eee274ff",
+      "rerun": "e5646229f318ca0d255b563681b502994a5f351546687df51ed6f921eee274ff"
+    },
+    {
+      "path": "cases/surge-1bpjrsu/genome.json",
+      "mode": "bytes",
+      "first": "57a8c354d7d3b8366beee773507a893f40b9e74d3275bd78dd4ab4739c9f2e45",
+      "rerun": "57a8c354d7d3b8366beee773507a893f40b9e74d3275bd78dd4ab4739c9f2e45"
+    },
+    {
+      "path": "cases/surge-1bpjrsu/world.json",
+      "mode": "bytes",
+      "first": "9fd4b0bc0ee7270527b21af84a3f8ba33abc48800e396913ff63438124777416",
+      "rerun": "9fd4b0bc0ee7270527b21af84a3f8ba33abc48800e396913ff63438124777416"
+    },
+    {
+      "path": "cases/surge-1bpjrsu/rejoin.json",
+      "mode": "bytes",
+      "first": "3349342b6408009037855d123799b81bccd9a2908aaf05dad85574634422ae24",
+      "rerun": "3349342b6408009037855d123799b81bccd9a2908aaf05dad85574634422ae24"
+    },
+    {
+      "path": "cases/surge-1bpjrsu/lighting.bin",
+      "mode": "bytes",
+      "first": "c16957ed99d2f442ceed6650e6bbf60d24e061bdf20db43463f6e3acafea14f1",
+      "rerun": "c16957ed99d2f442ceed6650e6bbf60d24e061bdf20db43463f6e3acafea14f1"
+    },
+    {
+      "path": "cases/surge-1bpjrsu/expedition.json",
+      "mode": "bytes",
+      "first": "cf23b08bff1391c3f57a3732f9627285fe7f83b0de992dc938b3c8b66be18c90",
+      "rerun": "cf23b08bff1391c3f57a3732f9627285fe7f83b0de992dc938b3c8b66be18c90"
+    },
+    {
+      "path": "cases/surge-1bpjrsu/motions.json",
+      "mode": "bytes",
+      "first": "f7ab8bcbf094a1dc056bb1307885a704f3ffa6b7bec38e57be3b93f38613ee57",
+      "rerun": "f7ab8bcbf094a1dc056bb1307885a704f3ffa6b7bec38e57be3b93f38613ee57"
+    },
+    {
+      "path": "cases/surge-1bpjrsu/alternatives.json",
+      "mode": "bytes",
+      "first": "2a165acdbd8840974154d28c4316e2571799506b5c65a3e8345b8e1a02f3cf94",
+      "rerun": "2a165acdbd8840974154d28c4316e2571799506b5c65a3e8345b8e1a02f3cf94"
+    },
+    {
+      "path": "cases/surge-1bpjrsu/replay.json",
+      "mode": "bytes",
+      "first": "e04b2c40a8b4466bb0a0942cd876841d79a037094f8abc68f61ae07a4f37dd3d",
+      "rerun": "e04b2c40a8b4466bb0a0942cd876841d79a037094f8abc68f61ae07a4f37dd3d"
+    },
+    {
+      "path": "cases/surge-1bpjrsu/raster.json",
+      "mode": "bytes",
+      "first": "bf1fc21ba9871ac9ae02062efdf1c3228498a5d4bd02e12ea81ae7ec3262f2e0",
+      "rerun": "bf1fc21ba9871ac9ae02062efdf1c3228498a5d4bd02e12ea81ae7ec3262f2e0"
+    },
+    {
+      "path": "cases/surge-1bpjrsu/validation.json",
+      "mode": "json except performance fields",
+      "first": "e2958c0202da03d3aac0c5d9144f86801bd5c9c4c318d2bd96d3fed8772688bb",
+      "rerun": "e2958c0202da03d3aac0c5d9144f86801bd5c9c4c318d2bd96d3fed8772688bb"
+    },
+    {
+      "path": "cases/surge-1bpjrsu/lighting.json",
+      "mode": "json except performance fields",
+      "first": "c286fb8f0373a5e0f6df61467618bdcf2c12d789fc190e7e2de11a77ce030c16",
+      "rerun": "c286fb8f0373a5e0f6df61467618bdcf2c12d789fc190e7e2de11a77ce030c16"
+    },
+    {
+      "path": "cases/surge-1m8t0br/genome.json",
+      "mode": "bytes",
+      "first": "da52f9ca42e120073baa9b6f5dbd2974b087b9bb651b32b252e442ac86853f34",
+      "rerun": "da52f9ca42e120073baa9b6f5dbd2974b087b9bb651b32b252e442ac86853f34"
+    },
+    {
+      "path": "cases/surge-1m8t0br/world.json",
+      "mode": "bytes",
+      "first": "3c37f7838ceced6230ca27c0ac3bd7f2aa4baa66f3a3ec24b344b75fa9eb6d52",
+      "rerun": "3c37f7838ceced6230ca27c0ac3bd7f2aa4baa66f3a3ec24b344b75fa9eb6d52"
+    },
+    {
+      "path": "cases/surge-1m8t0br/rejoin.json",
+      "mode": "bytes",
+      "first": "16a33a7aeedbfed067a32616096bc69202bac6587c4203ed671f23a42756f27c",
+      "rerun": "16a33a7aeedbfed067a32616096bc69202bac6587c4203ed671f23a42756f27c"
+    },
+    {
+      "path": "cases/surge-1m8t0br/lighting.bin",
+      "mode": "bytes",
+      "first": "49a3465b69bb7c211d0663cbe208e97b6fd820a1bb25e452355e71d27d75202f",
+      "rerun": "49a3465b69bb7c211d0663cbe208e97b6fd820a1bb25e452355e71d27d75202f"
+    },
+    {
+      "path": "cases/surge-1m8t0br/expedition.json",
+      "mode": "bytes",
+      "first": "94c15dd75901268c0c7cf07f6914f83699f48de92c823af40f29a8bfc3103c36",
+      "rerun": "94c15dd75901268c0c7cf07f6914f83699f48de92c823af40f29a8bfc3103c36"
+    },
+    {
+      "path": "cases/surge-1m8t0br/motions.json",
+      "mode": "bytes",
+      "first": "e501bd3a421950b1fbaa240274751b3cb580c4ee1d6fa7b7df8b79a9e4f837d2",
+      "rerun": "e501bd3a421950b1fbaa240274751b3cb580c4ee1d6fa7b7df8b79a9e4f837d2"
+    },
+    {
+      "path": "cases/surge-1m8t0br/alternatives.json",
+      "mode": "bytes",
+      "first": "72c1dbaa5d17f2bb5d5ca59ee8b09e4df6757bf7af0b6219c9dd4d2697716564",
+      "rerun": "72c1dbaa5d17f2bb5d5ca59ee8b09e4df6757bf7af0b6219c9dd4d2697716564"
+    },
+    {
+      "path": "cases/surge-1m8t0br/replay.json",
+      "mode": "bytes",
+      "first": "7d946c20c2e0a44c6ac4091ab2c9cb98a132bb125a178f5ef60eb498b6dba212",
+      "rerun": "7d946c20c2e0a44c6ac4091ab2c9cb98a132bb125a178f5ef60eb498b6dba212"
+    },
+    {
+      "path": "cases/surge-1m8t0br/raster.json",
+      "mode": "bytes",
+      "first": "4ef269ac9998441096c4655dec926c92ced1d3d14b37b44953704210cf467b8c",
+      "rerun": "4ef269ac9998441096c4655dec926c92ced1d3d14b37b44953704210cf467b8c"
+    },
+    {
+      "path": "cases/surge-1m8t0br/validation.json",
+      "mode": "json except performance fields",
+      "first": "4411f351daeb40852535eb6b117dbb5a5621b4b83e624f5fa9929c29f9b3c622",
+      "rerun": "4411f351daeb40852535eb6b117dbb5a5621b4b83e624f5fa9929c29f9b3c622"
+    },
+    {
+      "path": "cases/surge-1m8t0br/lighting.json",
+      "mode": "json except performance fields",
+      "first": "34f02c4813fe7a79b7d9d89bade53ddf41528bc85469df86ff0ddff3cbaf0519",
+      "rerun": "34f02c4813fe7a79b7d9d89bade53ddf41528bc85469df86ff0ddff3cbaf0519"
+    },
+    {
+      "path": "dist/index.html",
+      "mode": "bytes",
+      "first": "bd82e183a1031e26f0144d858f49fd650fe78a20929a5c97fee63f013ffc0887",
+      "rerun": "bd82e183a1031e26f0144d858f49fd650fe78a20929a5c97fee63f013ffc0887"
+    }
+  ]
+}

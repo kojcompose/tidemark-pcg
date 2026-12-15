@@ -1,0 +1,796 @@
+{
+  "generation": {
+    "node": "v22.15.1",
+    "training": 1000,
+    "retained": 571,
+    "base": 421,
+    "lead": 21,
+    "hopsPerFamily": 22,
+    "returnBasins": [
+      1,
+      3,
+      1
+    ],
+    "elapsedSeconds": 346.391,
+    "finalists": [
+      "surge-1vfd3sl",
+      "surge-1bpjrsu",
+      "surge-1m8t0br"
+    ]
+  },
+  "comparisons": [
+    {
+      "a": "潮闸塔院",
+      "b": "伏潮回廊",
+      "distance": 1.2879,
+      "distinct": true
+    },
+    {
+      "a": "潮闸塔院",
+      "b": "远灯岬堡",
+      "distance": 1.1274,
+      "distinct": true
+    },
+    {
+      "a": "伏潮回廊",
+      "b": "远灯岬堡",
+      "distance": 1.1329,
+      "distinct": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "潮闸塔院",
+      "metrics": {
+        "seed": "surge-1vfd3sl",
+        "motif": "bowl",
+        "pattern": "brachiate",
+        "bodies": 966,
+        "zones": 83,
+        "edges": 114,
+        "shape": "acf10a78",
+        "worldHash": "0b88a36c",
+        "C0": {},
+        "Vhard": 0,
+        "valid": true,
+        "C1": {
+          "wwr": 0,
+          "aspect": 0,
+          "tv": 0,
+          "load": 0,
+          "contrast": 0,
+          "salience": 0,
+          "retract": 0,
+          "DANGLING": 0
+        },
+        "penalty": 0,
+        "raw": {
+          "wwr": 0.03760609819017742,
+          "aspect": 1.4639340256566897,
+          "tv": 1.1733333333333333,
+          "load": 3,
+          "contrast": 2.19091,
+          "salience": 0.31312,
+          "retract": 0
+        },
+        "Q": {
+          "framing": 0.4846,
+          "pacing": 0.6676,
+          "loop": 0.8304
+        },
+        "quality": 0.6452515,
+        "BC": [
+          0.025544,
+          0.515114,
+          0.381971,
+          0.493144
+        ],
+        "features": {
+          "event": "e135c2ba",
+          "trace": "83b92879",
+          "sky": "8abe9956",
+          "structure": "c259c411",
+          "walk": "019c690d",
+          "census": [
+            "2:I:walk:0",
+            "3:T:walk:0",
+            "4:T:CLIMB:-1",
+            "2:T:CLIMB:-1",
+            "4:O:walk:0",
+            "2:I:walk:0",
+            "3:I:walk:0",
+            "3:O:walk:0",
+            "2:O:walk:0",
+            "3:O:walk:0",
+            "2:O:walk:0",
+            "4:I:walk:0",
+            "2:O:walk:0",
+            "4:O:walk:0",
+            "3:O:walk:0",
+            "4:O:walk:0",
+            "3:I:walk:0",
+            "4:I:walk:0",
+            "2:O:walk:0",
+            "3:I:walk:0",
+            "4:I:walk:0",
+            "3:O:LADDER:-1",
+            "3:I:walk:0",
+            "2:I:walk:0",
+            "4:I:walk:0",
+            "3:I:walk:0",
+            "3:I:walk:0",
+            "1:I:walk:0",
+            "3:I:walk:0",
+            "2:I:walk:0",
+            "4:I:walk:0",
+            "3:I:walk:0",
+            "3:I:LADDER:1",
+            "3:O:walk:0",
+            "4:I:STAIR:1",
+            "2:T:walk:0",
+            "4:T:GAP_JUMP:0",
+            "4:T:walk:0",
+            "4:I:walk:0",
+            "3:T:BRIDGE:0",
+            "2:B:BRIDGE:0",
+            "2:T:walk:0",
+            "3:I:walk:0",
+            "2:I:walk:0",
+            "2:I:STAIR:1",
+            "2:T:walk:0",
+            "2:T:walk:0",
+            "2:T:walk:0"
+          ],
+          "skyline": [
+            6,
+            4,
+            4,
+            0,
+            4,
+            4,
+            4,
+            2,
+            2,
+            4,
+            4,
+            4,
+            4,
+            6
+          ],
+          "BC": [
+            0.025544,
+            0.515114,
+            0.381971,
+            0.493144
+          ],
+          "family": "mesh/open/nested"
+        },
+        "readable": true,
+        "primary": 48,
+        "seconds": 146.64444444444445,
+        "roof": 5,
+        "under": 1,
+        "underFirst": true,
+        "gap": true,
+        "stageTimes": {
+          "physical": 187.65,
+          "sight": 3.88,
+          "metrics": 87.63,
+          "audit": 90.61,
+          "total": 369.77
+        }
+      },
+      "state": {
+        "regions": 50,
+        "nodes": 83,
+        "initial": 37,
+        "bitset": true,
+        "A": {
+          "shortcuts": 1,
+          "reachPlus": 510,
+          "coReachMinus": 510,
+          "certificate": true,
+          "enumerated": false
+        },
+        "B": {
+          "mask": [
+            0,
+            1,
+            3
+          ],
+          "bypass": 0
+        },
+        "C": [
+          {
+            "ids": [
+              "vLIFT-44"
+            ],
+            "resources": [
+              "44@0",
+              "44@2",
+              "drive/vLIFT-44"
+            ],
+            "states": 6,
+            "safe": true,
+            "uniform": true,
+            "failed": []
+          }
+        ],
+        "D": {
+          "groups": 1,
+          "states": 2,
+          "wetCells": 7,
+          "cpSafe": true
+        },
+        "R": 510,
+        "W": 510,
+        "win": 4,
+        "arcs": 1986,
+        "resetEdges": 522,
+        "withoutDeath": 510,
+        "needsDeath": 0,
+        "locks": 0,
+        "inaccessible": [],
+        "counterexample": [],
+        "problems": [],
+        "ms": 1.2445,
+        "ok": true
+      },
+      "explicit": {
+        "regions": 83,
+        "nodes": 83,
+        "initial": 66,
+        "bitset": true,
+        "A": {
+          "shortcuts": 1,
+          "reachPlus": 1748,
+          "coReachMinus": 1748,
+          "certificate": true,
+          "enumerated": true
+        },
+        "B": {
+          "mask": [
+            0,
+            1,
+            3
+          ],
+          "bypass": 0
+        },
+        "C": [
+          {
+            "ids": [
+              "vLIFT-44"
+            ],
+            "resources": [
+              "44@0",
+              "44@2",
+              "drive/vLIFT-44"
+            ],
+            "states": 6,
+            "safe": true,
+            "uniform": true,
+            "failed": []
+          }
+        ],
+        "D": {
+          "groups": 1,
+          "states": 2,
+          "wetCells": 7,
+          "cpSafe": true
+        },
+        "R": 3496,
+        "W": 3496,
+        "win": 16,
+        "arcs": 13152,
+        "resetEdges": 3544,
+        "withoutDeath": 3496,
+        "needsDeath": 0,
+        "locks": 0,
+        "inaccessible": [],
+        "counterexample": [],
+        "problems": [],
+        "ms": 10.7243,
+        "ok": true
+      },
+      "verification": {
+        "R": 3496,
+        "W": 3496,
+        "win": 16,
+        "arcs": 13152,
+        "resetEdges": 3544,
+        "withoutDeath": 3496,
+        "iterations": [
+          43,
+          47
+        ]
+      },
+      "quality": 0.6452515
+    },
+    {
+      "name": "伏潮回廊",
+      "metrics": {
+        "seed": "surge-1bpjrsu",
+        "motif": "citadel",
+        "pattern": "hub",
+        "bodies": 1170,
+        "zones": 83,
+        "edges": 112,
+        "shape": "52fad752",
+        "worldHash": "33a99c16",
+        "C0": {},
+        "Vhard": 0,
+        "valid": true,
+        "C1": {
+          "wwr": 0,
+          "aspect": 0,
+          "tv": 0,
+          "load": 0,
+          "contrast": 0,
+          "salience": 0,
+          "retract": 0,
+          "DANGLING": 0
+        },
+        "penalty": 0,
+        "raw": {
+          "wwr": 0.041674103884427695,
+          "aspect": 1.3949946242981726,
+          "tv": 1.9692307692307693,
+          "load": 3.6666666666666665,
+          "contrast": 2.01597,
+          "salience": 0.33062,
+          "retract": 0.0282
+        },
+        "Q": {
+          "framing": 0.5437,
+          "pacing": 0.6064,
+          "loop": 0.7925
+        },
+        "quality": 0.6393018,
+        "BC": [
+          0.036416,
+          0.430616,
+          0.354949,
+          0.57492
+        ],
+        "features": {
+          "event": "804eafd2",
+          "trace": "77f24ac8",
+          "sky": "0f9ace0e",
+          "structure": "0f28a4fb",
+          "walk": "bca031a7",
+          "census": [
+            "2:O:walk:0",
+            "4:I:walk:0",
+            "4:I:walk:0",
+            "4:I:walk:0",
+            "3:I:walk:0",
+            "4:I:walk:0",
+            "2:O:walk:0",
+            "2:O:walk:0",
+            "4:O:walk:0",
+            "4:I:STAIR:1",
+            "3:T:walk:0",
+            "2:I:walk:0",
+            "4:T:GAP_JUMP:0",
+            "3:T:walk:0",
+            "4:I:walk:0",
+            "3:I:walk:0",
+            "4:T:BRIDGE:0",
+            "2:B:BRIDGE:0",
+            "4:I:walk:0",
+            "2:I:STAIR:1",
+            "2:T:walk:0",
+            "3:I:walk:0",
+            "2:I:walk:0"
+          ],
+          "skyline": [
+            2,
+            6,
+            6,
+            6,
+            5,
+            5,
+            1,
+            6,
+            6,
+            6,
+            6,
+            6,
+            5,
+            2
+          ],
+          "BC": [
+            0.036416,
+            0.430616,
+            0.354949,
+            0.57492
+          ],
+          "family": "fork/open/simple"
+        },
+        "readable": true,
+        "primary": 23,
+        "seconds": 69.36666666666666,
+        "roof": 2,
+        "under": 1,
+        "underFirst": true,
+        "gap": true,
+        "stageTimes": {
+          "physical": 154.27,
+          "sight": 3,
+          "metrics": 76.14,
+          "audit": 95.36,
+          "total": 328.77
+        }
+      },
+      "state": {
+        "regions": 65,
+        "nodes": 83,
+        "initial": 53,
+        "bitset": true,
+        "A": {
+          "shortcuts": 1,
+          "reachPlus": 686,
+          "coReachMinus": 686,
+          "certificate": true,
+          "enumerated": false
+        },
+        "B": {
+          "mask": [
+            0,
+            1,
+            3
+          ],
+          "bypass": 0
+        },
+        "C": [
+          {
+            "ids": [
+              "vLIFT-2"
+            ],
+            "resources": [
+              "2@0",
+              "2@2",
+              "drive/vLIFT-2"
+            ],
+            "states": 6,
+            "safe": true,
+            "uniform": true,
+            "failed": []
+          }
+        ],
+        "D": {
+          "groups": 1,
+          "states": 2,
+          "wetCells": 1,
+          "cpSafe": true
+        },
+        "R": 686,
+        "W": 686,
+        "win": 4,
+        "arcs": 2590,
+        "resetEdges": 698,
+        "withoutDeath": 686,
+        "needsDeath": 0,
+        "locks": 0,
+        "inaccessible": [],
+        "counterexample": [],
+        "problems": [],
+        "ms": 1.6656,
+        "ok": true
+      },
+      "explicit": {
+        "regions": 83,
+        "nodes": 83,
+        "initial": 70,
+        "bitset": true,
+        "A": {
+          "shortcuts": 1,
+          "reachPlus": 1788,
+          "coReachMinus": 1788,
+          "certificate": true,
+          "enumerated": true
+        },
+        "B": {
+          "mask": [
+            0,
+            1,
+            3
+          ],
+          "bypass": 0
+        },
+        "C": [
+          {
+            "ids": [
+              "vLIFT-2"
+            ],
+            "resources": [
+              "2@0",
+              "2@2",
+              "drive/vLIFT-2"
+            ],
+            "states": 6,
+            "safe": true,
+            "uniform": true,
+            "failed": []
+          }
+        ],
+        "D": {
+          "groups": 1,
+          "states": 2,
+          "wetCells": 1,
+          "cpSafe": true
+        },
+        "R": 3576,
+        "W": 3576,
+        "win": 16,
+        "arcs": 13024,
+        "resetEdges": 3624,
+        "withoutDeath": 3576,
+        "needsDeath": 0,
+        "locks": 0,
+        "inaccessible": [],
+        "counterexample": [],
+        "problems": [],
+        "ms": 11.5576,
+        "ok": true
+      },
+      "verification": {
+        "R": 3576,
+        "W": 3576,
+        "win": 16,
+        "arcs": 13024,
+        "resetEdges": 3624,
+        "withoutDeath": 3576,
+        "iterations": [
+          24,
+          24
+        ]
+      },
+      "quality": 0.6393018
+    },
+    {
+      "name": "远灯岬堡",
+      "metrics": {
+        "seed": "surge-1m8t0br",
+        "motif": "steps",
+        "pattern": "pilgrim",
+        "bodies": 1046,
+        "zones": 79,
+        "edges": 107,
+        "shape": "1b794742",
+        "worldHash": "30bc8b9c",
+        "C0": {},
+        "Vhard": 0,
+        "valid": true,
+        "C1": {
+          "wwr": 0,
+          "aspect": 0,
+          "tv": 0,
+          "load": 0,
+          "contrast": 0,
+          "salience": 0,
+          "retract": 0,
+          "DANGLING": 0
+        },
+        "penalty": 0,
+        "raw": {
+          "wwr": 0.04441660173658358,
+          "aspect": 1.4003759398496236,
+          "tv": 1.2272727272727273,
+          "load": 3.1,
+          "contrast": 2.2809,
+          "salience": 0.35509,
+          "retract": 0.0246
+        },
+        "Q": {
+          "framing": 0.4385,
+          "pacing": 0.5474,
+          "loop": 0.822
+        },
+        "quality": 0.5821685,
+        "BC": [
+          0.036662,
+          0.332135,
+          0.367802,
+          0.634288
+        ],
+        "features": {
+          "event": "031153e0",
+          "trace": "c98259e3",
+          "sky": "14816440",
+          "structure": "3a85f532",
+          "walk": "4930a4ba",
+          "census": [
+            "1:I:walk:0",
+            "3:I:walk:0",
+            "3:I:DROP:-1",
+            "2:I:walk:0",
+            "3:I:walk:0",
+            "2:I:walk:0",
+            "3:I:walk:0",
+            "2:I:walk:0",
+            "2:I:walk:0",
+            "2:O:walk:0",
+            "2:I:walk:0",
+            "4:I:walk:0",
+            "4:I:walk:0",
+            "4:I:STAIR:1",
+            "4:T:walk:0",
+            "3:I:walk:0",
+            "3:T:walk:0",
+            "4:T:BRIDGE:0",
+            "2:B:BRIDGE:0",
+            "3:T:walk:0",
+            "3:I:walk:0",
+            "2:I:walk:0",
+            "3:I:STAIR:1",
+            "2:T:walk:0",
+            "2:I:walk:0"
+          ],
+          "skyline": [
+            0,
+            2,
+            2,
+            4,
+            6,
+            4,
+            5,
+            4,
+            6,
+            4,
+            2,
+            5,
+            4,
+            0
+          ],
+          "BC": [
+            0.036662,
+            0.332135,
+            0.367802,
+            0.634288
+          ],
+          "family": "fork/open/simple"
+        },
+        "readable": true,
+        "primary": 25,
+        "seconds": 69.53333333333333,
+        "roof": 5,
+        "under": 0,
+        "underFirst": false,
+        "gap": false,
+        "stageTimes": {
+          "physical": 137.79,
+          "sight": 3,
+          "metrics": 81.71,
+          "audit": 110.16,
+          "total": 332.67
+        }
+      },
+      "state": {
+        "regions": 51,
+        "nodes": 79,
+        "initial": 39,
+        "bitset": true,
+        "A": {
+          "shortcuts": 1,
+          "reachPlus": 554,
+          "coReachMinus": 554,
+          "certificate": true,
+          "enumerated": false
+        },
+        "B": {
+          "mask": [
+            0,
+            2,
+            3
+          ],
+          "bypass": 0
+        },
+        "C": [
+          {
+            "ids": [
+              "vLIFT-6"
+            ],
+            "resources": [
+              "6@0",
+              "6@2",
+              "drive/vLIFT-6"
+            ],
+            "states": 6,
+            "safe": true,
+            "uniform": true,
+            "failed": []
+          }
+        ],
+        "D": {
+          "groups": 1,
+          "states": 2,
+          "wetCells": 5,
+          "cpSafe": true
+        },
+        "R": 554,
+        "W": 554,
+        "win": 4,
+        "arcs": 2164,
+        "resetEdges": 572,
+        "withoutDeath": 554,
+        "needsDeath": 0,
+        "locks": 0,
+        "inaccessible": [],
+        "counterexample": [],
+        "problems": [],
+        "ms": 1.3893,
+        "ok": true
+      },
+      "explicit": {
+        "regions": 79,
+        "nodes": 79,
+        "initial": 66,
+        "bitset": true,
+        "A": {
+          "shortcuts": 1,
+          "reachPlus": 1772,
+          "coReachMinus": 1772,
+          "certificate": true,
+          "enumerated": true
+        },
+        "B": {
+          "mask": [
+            0,
+            2,
+            3
+          ],
+          "bypass": 0
+        },
+        "C": [
+          {
+            "ids": [
+              "vLIFT-6"
+            ],
+            "resources": [
+              "6@0",
+              "6@2",
+              "drive/vLIFT-6"
+            ],
+            "states": 6,
+            "safe": true,
+            "uniform": true,
+            "failed": []
+          }
+        ],
+        "D": {
+          "groups": 1,
+          "states": 2,
+          "wetCells": 5,
+          "cpSafe": true
+        },
+        "R": 3544,
+        "W": 3544,
+        "win": 16,
+        "arcs": 13000,
+        "resetEdges": 3616,
+        "withoutDeath": 3544,
+        "needsDeath": 0,
+        "locks": 0,
+        "inaccessible": [],
+        "counterexample": [],
+        "problems": [],
+        "ms": 12.3332,
+        "ok": true
+      },
+      "verification": {
+        "R": 3544,
+        "W": 3544,
+        "win": 16,
+        "arcs": 13000,
+        "resetEdges": 3616,
+        "withoutDeath": 3544,
+        "iterations": [
+          23,
+          25
+        ]
+      },
+      "quality": 0.5821685
+    }
+  ]
+}

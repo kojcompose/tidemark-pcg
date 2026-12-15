@@ -1,0 +1,179 @@
+{
+  "total": 1000,
+  "holdout": 128,
+  "threads": 5,
+  "elapsed": 101.187,
+  "main": {
+    "n": 1000,
+    "hard": 994,
+    "fullyQualified": 605,
+    "complete": 1000,
+    "zeroLocks": 1000,
+    "tests": 209120,
+    "motionFailures": 0,
+    "observed": {
+      "APPROACH": 6
+    },
+    "graph": 1000,
+    "events": 1000,
+    "traces": 1000,
+    "skylines": 1000,
+    "walks": 836,
+    "family": {
+      "mesh/open/nested": 338,
+      "mesh/open/simple": 328,
+      "fork/open/nested": 196,
+      "fork/open/simple": 127,
+      "fork/spine/nested": 7,
+      "chain/open/nested": 2,
+      "mesh/spine/nested": 2
+    },
+    "motifs": {
+      "steps": 271,
+      "citadel": 266,
+      "bowl": 243,
+      "twins": 220
+    },
+    "patterns": {
+      "pilgrim": 265,
+      "braid": 251,
+      "brachiate": 248,
+      "hub": 236
+    },
+    "alternatives": {
+      "1": 102,
+      "2": 392,
+      "3": 506
+    },
+    "nearestDistance": [
+      0.3636,
+      0.4643,
+      0.55
+    ],
+    "pairwiseDistance": [
+      0.5926,
+      0.7368,
+      0.8571
+    ],
+    "length": [
+      16,
+      27,
+      40
+    ],
+    "seconds": [
+      52.5333,
+      85.1,
+      123.4889
+    ],
+    "quality": [
+      0.4593,
+      0.5457,
+      0.6272
+    ],
+    "Q": {
+      "framing": [
+        0.3876,
+        0.4507,
+        0.5179
+      ],
+      "pacing": [
+        0.3451,
+        0.459,
+        0.6387
+      ],
+      "loop": [
+        0.5736,
+        0.8002,
+        0.8919
+      ]
+    },
+    "dual": 595,
+    "roomRoof": 1000,
+    "gaps": 405
+  },
+  "reserve": {
+    "n": 128,
+    "hard": 128,
+    "fullyQualified": 87,
+    "complete": 128,
+    "zeroLocks": 128,
+    "tests": 26147,
+    "motionFailures": 0,
+    "observed": {},
+    "graph": 128,
+    "events": 128,
+    "traces": 128,
+    "skylines": 128,
+    "walks": 126,
+    "family": {
+      "mesh/open/nested": 41,
+      "mesh/open/simple": 39,
+      "fork/open/nested": 27,
+      "fork/open/simple": 19,
+      "fork/spine/simple": 1,
+      "fork/spine/nested": 1
+    },
+    "motifs": {
+      "bowl": 37,
+      "steps": 37,
+      "citadel": 31,
+      "twins": 23
+    },
+    "patterns": {
+      "pilgrim": 39,
+      "braid": 32,
+      "brachiate": 31,
+      "hub": 26
+    },
+    "alternatives": {
+      "1": 9,
+      "2": 59,
+      "3": 60
+    },
+    "nearestDistance": [
+      0.4286,
+      0.5,
+      0.5882
+    ],
+    "pairwiseDistance": [
+      0.5833,
+      0.7273,
+      0.85
+    ],
+    "length": [
+      16,
+      28,
+      39
+    ],
+    "seconds": [
+      48.2667,
+      87.3556,
+      122.9222
+    ],
+    "quality": [
+      0.4553,
+      0.5526,
+      0.6188
+    ],
+    "Q": {
+      "framing": [
+        0.3874,
+        0.4601,
+        0.5222
+      ],
+      "pacing": [
+        0.3231,
+        0.4616,
+        0.6463
+      ],
+      "loop": [
+        0.5932,
+        0.7886,
+        0.8854
+      ]
+    },
+    "dual": 78,
+    "roomRoof": 128,
+    "gaps": 50
+  }
+}

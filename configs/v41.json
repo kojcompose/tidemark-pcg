@@ -1,0 +1,20 @@
+{
+  "version": "4.1.0",
+  "physics": {
+    "half": 2.5, "thick": 0.3, "clearance": 2.2, "radius": 0.31,
+    "height": 1.78, "eye": 1.61, "mantle": 3.4, "walk": 4.75,
+    "run": 6.8, "gravity": 19.6, "jump": 4.9, "step": 0.23,
+    "safeDrop": 6.35, "hz": 90, "corridor": 1.6,
+    "stable": 0.75, "blocked": 1.4, "gap": 1.54
+  },
+  "c1": {
+    "wwr": [0.035,0.40], "aspect": [1,2.15], "tv": [0.45,3.6],
+    "load": [2,4], "contrast": [1.8,100], "salience": [0,0.8],
+    "retract": [0,0.68]
+  },
+  "sampling":{
+    "voxel":0.5, "arm":3.1, "lagMeters":9, "paceStep":1.5,
+    "peakProminence":0.26, "peaksPer100m":[1,7], "reachLimit":512,
+    "cameraFov":76, "niches":24, "maxRay":86
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "report": "005734db3ac6a605b4795c81c9eed798b519628d731acd69947f2dc027178c54",
+  "game": "bd82e183a1031e26f0144d858f49fd650fe78a20929a5c97fee63f013ffc0887",
+  "browser": "158.0.4370.61",
+  "tabs": [
+    {
+      "section": "map",
+      "i": 0
+    },
+    {
+      "section": "path",
+      "i": 0
+    },
+    {
+      "section": "proof",
+      "i": 0
+    },
+    {
+      "section": "vision",
+      "i": 0
+    },
+    {
+      "section": "population",
+      "i": 0
+    },
+    {
+      "section": "film",
+      "i": 0
+    },
+    {
+      "section": "map",
+      "i": 1
+    },
+    {
+      "section": "path",
+      "i": 1
+    },
+    {
+      "section": "proof",
+      "i": 1
+    },
+    {
+      "section": "vision",
+      "i": 1
+    },
+    {
+      "section": "population",
+      "i": 1
+    },
+    {
+      "section": "film",
+      "i": 1
+    },
+    {
+      "section": "map",
+      "i": 2
+    },
+    {
+      "section": "path",
+      "i": 2
+    },
+    {
+      "section": "proof",
+      "i": 2
+    },
+    {
+      "section": "vision",
+      "i": 2
+    },
+    {
+      "section": "population",
+      "i": 2
+    },
+    {
+      "section": "film",
+      "i": 2
+    }
+  ],
+  "offlineLinks": [
+    {
+      "mode": "audit",
+      "params": "?case=3&door=1"
+    },
+    {
+      "mode": "audit",
+      "params": "?case=3&view=fault"
+    },
+    {
+      "mode": "audit",
+      "params": "?case=3&view=light"
+    },
+    {
+      "mode": "replay",
+      "params": "?case=1&route=gold"
+    },
+    {
+      "mode": "replay",
+      "params": "?case=1&route=side"
+    },
+    {
+      "mode": "replay",
+      "params": "?case=2&route=gold"
+    },
+    {
+      "mode": "replay",
+      "params": "?case=2&route=side"
+    },
+    {
+      "mode": "replay",
+      "params": "?case=3&route=gold"
+    },
+    {
+      "mode": "replay",
+      "params": "?case=3&route=side"
+    },
+    {
+      "mode": "replay",
+      "params": "?case=3&route=side&tick=2589"
+    },
+    {
+      "mode": "home",
+      "params": "?case=3&view=gray"
+    },
+    {
+      "mode": "home",
+      "params": "?seed=surge-1ynh0j8"
+    },
+    {
+      "mode": "home",
+      "params": "?seed=surge-15nzeka"
+    },
+    {
+      "mode": "home",
+      "params": "?seed=surge-1bl40td"
+    },
+    {
+      "mode": "home",
+      "params": "?seed=surge-1usowjw"
+    },
+    {
+      "mode": "home",
+      "params": "?seed=surge-4j30te"
+    },
+    {
+      "mode": "home",
+      "params": "?seed=surge-ihwez4"
+    },
+    {
+      "mode": "home",
+      "params": "?seed=surge-cs77j0"
+    },
+    {
+      "mode": "home",
+      "params": "?seed=surge-18zgqyv"
+    },
+    {
+      "mode": "home",
+      "params": "?seed=surge-1b5nhq7"
+    }
+  ],
+  "recordings": [
+    {
+      "seed": "surge-1vfd3sl",
+      "id": "gold",
+      "status": "2:26 / 2:26"
+    },
+    {
+      "seed": "surge-1vfd3sl",
+      "id": 0,
+      "status": "2:19 / 2:19"
+    },
+    {
+      "seed": "surge-1vfd3sl",
+      "id": 1,
+      "status": "2:19 / 2:19"
+    },
+    {
+      "seed": "surge-1vfd3sl",
+      "id": 2,
+      "status": "2:21 / 2:21"
+    },
+    {
+      "seed": "surge-1vfd3sl",
+      "id": "side",
+      "status": "7:42 / 7:42"
+    },
+    {
+      "seed": "surge-1bpjrsu",
+      "id": "gold",
+      "status": "1:09 / 1:09"
+    },
+    {
+      "seed": "surge-1bpjrsu",
+      "id": 0,
+      "status": "1:04 / 1:04"
+    },
+    {
+      "seed": "surge-1bpjrsu",
+      "id": 1,
+      "status": "1:42 / 1:42"
+    },
+    {
+      "seed": "surge-1bpjrsu",
+      "id": "side",
+      "status": "5:36 / 5:36"
+    },
+    {
+      "seed": "surge-1m8t0br",
+      "id": "gold",
+      "status": "1:09 / 1:09"
+    },
+    {
+      "seed": "surge-1m8t0br",
+      "id": 0,
+      "status": "1:07 / 1:07"
+    },
+    {
+      "seed": "surge-1m8t0br",
+      "id": 1,
+      "status": "1:10 / 1:10"
+    },
+    {
+      "seed": "surge-1m8t0br",
+      "id": "side",
+      "status": "6:21 / 6:21"
+    }
+  ],
+  "samples": [
+    {
+      "seed": "surge-1ynh0j8",
+      "worldHash": "b013222a",
+      "rho": 0.026
+    },
+    {
+      "seed": "surge-15nzeka",
+      "worldHash": "19cb28d3",
+      "rho": -0.089
+    },
+    {
+      "seed": "surge-1bl40td",
+      "worldHash": "0852d054",
+      "rho": -0.2269
+    },
+    {
+      "seed": "surge-1usowjw",
+      "worldHash": "13ba96d6",
+      "rho": -0.2782
+    },
+    {
+      "seed": "surge-4j30te",
+      "worldHash": "deaf5b01",
+      "rho": -0.0974
+    },
+    {
+      "seed": "surge-ihwez4",
+      "worldHash": "d7bc4666",
+      "rho": -0.1505
+    },
+    {
+      "seed": "surge-cs77j0",
+      "worldHash": "be027697",
+      "rho": -0.2497
+    },
+    {
+      "seed": "surge-18zgqyv",
+      "worldHash": "e3adc7dd",
+      "rho": -0.1464
+    },
+    {
+      "seed": "surge-1b5nhq7",
+      "worldHash": "54ed069f",
+      "rho": -0.0518
+    }
+  ],
+  "errors": [],
+  "remote": [],
+  "widths": [
+    390,
+    844,
+    1280
+  ],
+  "linkCount": 63
+}

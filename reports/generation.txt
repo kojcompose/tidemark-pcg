@@ -1,0 +1,84 @@
+﻿
+> tidemark-pcg@4.1.0 generate
+> tsx scripts/generate.ts
+
+eligible 571 pool 421 early beacon [
+  [ 'surge-1vfd3sl', 0.6425844, 'bowl', 'INDOOR' ],
+  [ 'surge-1stkk3y', 0.6056419, 'twins', 'OPEN' ],
+  [ 'surge-ajt2je', 0.5975395, 'steps', 'OPEN' ],
+  [ 'surge-1qnz4fl', 0.5930103, 'bowl', 'OPEN' ],
+  [ 'surge-ikkelx', 0.5814354, 'bowl', 'OPEN' ],
+  [ 'surge-n5ieni', 0.5747842, 'bowl', 'INDOOR' ],
+  [ 'surge-i51qtn', 0.5709175, 'bowl', 'OPEN' ],
+  [ 'surge-1a00lqw', 0.5474674, 'bowl', 'OPEN' ]
+]
+fuse 20 Line quality 0.6425844
+fuse 40 Fenestration quality 0.6425844
+fuse 60 Door quality 0.6425844
+fuse 80 Fenestration quality 0.6425844
+fuse 100 Line quality 0.6425844
+fuse 120 Door quality 0.6425844
+fuse 140 Fenestration quality 0.6425844
+fuse 160 Fenestration quality 0.6425844
+fuse 180 Door quality 0.6425844
+fuse 200 PortalToggle quality 0.6425844
+fuse 220 Door quality 0.6425844
+fuse 240 PortalToggle quality 0.6425844
+fuse 260 Window quality 0.6425844
+fuse 280 RetimeWindow quality 0.6429079
+selected surge-1vfd3sl bowl 0.6429079 lineage [
+  'RemoveRuin 41 metric=3.569 chamfer=9.436',
+  'Door p2_2_1_8',
+  'Window 2/33-40',
+  'Window 0/7#2',
+  'Door p-2_-2_15_16',
+  'Window 0/0-1',
+  'Door p2_2_22_29',
+  'Door p0_0_29_36',
+  'Line z2',
+  'Door p2_2_1_8'
+]
+pressure 20 Line quality 0.6400455
+pressure 40 Line quality 0.6400455
+pressure 60 PortalToggle quality 0.6468804
+pressure 80 Line quality 0.6468804
+pressure 100 Window quality 0.6468804
+pressure 120 Door quality 0.6468804
+pressure 140 Fenestration quality 0.6468804
+pressure 160 Door quality 0.6468804
+pressure 180 Line quality 0.6468804
+pressure 200 Reconnect quality 0.6468804
+pressure 220 Window quality 0.6574855
+pressure 240 RetimeWindow quality 0.6574855
+pressure 260 Fenestration quality 0.6574855
+pressure 280 Line quality 0.6599337
+selected surge-1bpjrsu citadel 0.6308791 lineage [
+  'HeightStep 17 -> 6',
+  'Door p2_2_21_22',
+  'Door p0_0_7_8',
+  'SlabRemove',
+  'ReattachPortal 1/2'
+]
+relay 20 Door quality 0.6357599
+relay 40 RetimeWindow quality 0.6378145
+relay 60 RetimeWindow quality 0.6378145
+relay 80 Window quality 0.6553766
+relay 100 Window quality 0.6553766
+relay 120 Line quality 0.6553766
+relay 140 Door quality 0.6553766
+relay 160 Line quality 0.6553766
+relay 180 ShaftMove quality 0.6553766
+relay 200 Fenestration quality 0.6553766
+relay 220 PortalToggle quality 0.6553766
+relay 240 Window quality 0.6553766
+relay 280 Window quality 0.6553766
+relay 300 Door quality 0.6557783
+side route failed: surge-1brpn32 no alternate approach for lift call
+side route failed: surge-1brpn32 no alternate approach for lift call
+selected surge-1m8t0br steps 0.5694207 lineage []
+return surge-1vfd3sl p0_0_18_25 p0_0_0_1 14.0667 1
+return surge-1bpjrsu p0_0_7_8 p0_0_38_39 6.0778 3
+return surge-1m8t0br p0_0_33_34 p0_0_25_32 10.4333 1
+exported cases/surge-1vfd3sl 222 462.6889s
+exported cases/surge-1bpjrsu 213 336.7333s
+exported cases/surge-1m8t0br 206 381.6111s

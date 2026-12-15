@@ -1,0 +1,1142 @@
+{
+  "gold": [
+    {
+      "name": "单向跳落",
+      "at": 414,
+      "source": "gallery12",
+      "tick": 400
+    },
+    {
+      "name": "排空水道",
+      "at": 1251,
+      "source": "begin:pump",
+      "tick": 1152
+    },
+    {
+      "name": "登梯",
+      "at": 3015,
+      "source": "vFLIGHT-40",
+      "tick": 3001
+    },
+    {
+      "name": "降下吊桥",
+      "at": 4052,
+      "source": "begin:bridge",
+      "tick": 3971
+    },
+    {
+      "name": "斜桥横渡",
+      "at": 4270,
+      "source": "span/w",
+      "tick": 4256
+    },
+    {
+      "name": "取得海床印",
+      "at": 5254,
+      "source": "begin:seal",
+      "tick": 5173
+    },
+    {
+      "name": "登梯",
+      "at": 5467,
+      "source": "vCORE-10",
+      "tick": 5453
+    },
+    {
+      "name": "点亮引航火",
+      "at": 6235,
+      "source": "begin:beacon",
+      "tick": 6154
+    }
+  ],
+  "side": [
+    {
+      "name": "屋顶跨缝",
+      "at": 485,
+      "source": "p2_2_25_26",
+      "tick": 471
+    },
+    {
+      "name": "单向跳落",
+      "at": 1481,
+      "source": "p2_0_38_45",
+      "tick": 1467
+    },
+    {
+      "name": "点亮避潮灯",
+      "at": 2020,
+      "source": "begin:checkpoint",
+      "tick": 1939
+    },
+    {
+      "name": "打开贯门栓",
+      "at": 2670,
+      "source": "begin:latch",
+      "tick": 2589
+    },
+    {
+      "name": "排空水道",
+      "at": 3059,
+      "source": "begin:pump",
+      "tick": 2960
+    },
+    {
+      "name": "重新蓄水",
+      "at": 3207,
+      "source": "begin:pump",
+      "tick": 3108
+    },
+    {
+      "name": "沿梯下降",
+      "at": 4387,
+      "source": "vLADDER-47",
+      "tick": 4373
+    },
+    {
+      "name": "溺水与重生",
+      "at": 5015,
+      "source": "death",
+      "tick": 4889
+    },
+    {
+      "name": "排空水道",
+      "at": 5851,
+      "source": "begin:pump",
+      "tick": 5752
+    },
+    {
+      "name": "升降梯上行",
+      "at": 7213,
+      "source": "vLIFT-6",
+      "tick": 7199
+    },
+    {
+      "name": "升降梯下行",
+      "at": 7616,
+      "source": "vLIFT-6",
+      "tick": 7602
+    },
+    {
+      "name": "攀上半层",
+      "at": 9229,
+      "source": "p0_1_9_16",
+      "tick": 9215
+    },
+    {
+      "name": "攀上半层",
+      "at": 9499,
+      "source": "p1_2_16_23",
+      "tick": 9485
+    },
+    {
+      "name": "屋顶跨缝",
+      "at": 10729,
+      "source": "p2_2_25_26",
+      "tick": 10715
+    },
+    {
+      "name": "升降梯下行",
+      "at": 12259,
+      "source": "vLIFT-6",
+      "tick": 12245
+    },
+    {
+      "name": "异层呼梯",
+      "at": 12339,
+      "source": "begin:call",
+      "tick": 12258
+    },
+    {
+      "name": "攀上半层",
+      "at": 14024,
+      "source": "p0_1_9_16",
+      "tick": 14010
+    },
+    {
+      "name": "攀上半层",
+      "at": 14294,
+      "source": "p1_2_16_23",
+      "tick": 14280
+    },
+    {
+      "name": "屋顶跨缝",
+      "at": 15524,
+      "source": "p2_2_25_26",
+      "tick": 15510
+    },
+    {
+      "name": "单向跳落",
+      "at": 16639,
+      "source": "gallery5",
+      "tick": 16625
+    },
+    {
+      "name": "升降梯上行",
+      "at": 17012,
+      "source": "vLIFT-6",
+      "tick": 16998
+    },
+    {
+      "name": "屋顶跨缝",
+      "at": 18695,
+      "source": "p2_2_25_26",
+      "tick": 18681
+    },
+    {
+      "name": "跨缝失足与落地",
+      "at": 18940,
+      "source": "p2_2_25_26/miss1",
+      "tick": 18926
+    },
+    {
+      "name": "横穿梯下",
+      "at": 19973,
+      "source": "vFLIGHT-40/under",
+      "tick": 19959
+    },
+    {
+      "name": "登梯",
+      "at": 20279,
+      "source": "vFLIGHT-40",
+      "tick": 20265
+    },
+    {
+      "name": "下梯",
+      "at": 20745,
+      "source": "vFacadeStair-41",
+      "tick": 20731
+    },
+    {
+      "name": "横穿梯下",
+      "at": 21204,
+      "source": "vFacadeStair-41/under",
+      "tick": 21190
+    },
+    {
+      "name": "登梯",
+      "at": 21519,
+      "source": "vFacadeStair-41",
+      "tick": 21505
+    },
+    {
+      "name": "降下吊桥",
+      "at": 22815,
+      "source": "begin:bridge",
+      "tick": 22734
+    },
+    {
+      "name": "斜桥横渡",
+      "at": 23033,
+      "source": "span/w",
+      "tick": 23019
+    },
+    {
+      "name": "取得海床印",
+      "at": 24017,
+      "source": "begin:seal",
+      "tick": 23936
+    },
+    {
+      "name": "斜桥横渡",
+      "at": 24754,
+      "source": "span/w",
+      "tick": 24740
+    },
+    {
+      "name": "收集潮录 1",
+      "at": 25500,
+      "source": "echo0",
+      "tick": 25392
+    },
+    {
+      "name": "单向跳落",
+      "at": 25976,
+      "source": "p2_0_22_23",
+      "tick": 25962
+    },
+    {
+      "name": "收集潮录 2",
+      "at": 27202,
+      "source": "echo1",
+      "tick": 27094
+    },
+    {
+      "name": "沿梯下降",
+      "at": 29855,
+      "source": "vLADDER-47",
+      "tick": 29841
+    },
+    {
+      "name": "收集潮录 3",
+      "at": 30619,
+      "source": "echo2",
+      "tick": 30511
+    },
+    {
+      "name": "沿梯上攀",
+      "at": 30873,
+      "source": "vLADDER-47",
+      "tick": 30859
+    },
+    {
+      "name": "登梯",
+      "at": 31728,
+      "source": "vFLIGHT-40",
+      "tick": 31714
+    },
+    {
+      "name": "斜桥横渡",
+      "at": 32763,
+      "source": "span/w",
+      "tick": 32749
+    },
+    {
+      "name": "登梯",
+      "at": 33554,
+      "source": "vCORE-10",
+      "tick": 33540
+    },
+    {
+      "name": "点亮引航火",
+      "at": 34322,
+      "source": "begin:beacon",
+      "tick": 34241
+    }
+  ],
+  "events": [
+    {
+      "id": "checkpoint",
+      "tick": 2042,
+      "from": {
+        "mask": 0,
+        "tide": 1,
+        "lift": 0,
+        "cp": false,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 0,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 46.74833415903047,
+        "y": 0,
+        "z": 73.88445139670831
+      }
+    },
+    {
+      "id": "latch",
+      "tick": 2714,
+      "from": {
+        "mask": 0,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [
+        "p0_0_25_32"
+      ],
+      "closed": [],
+      "at": {
+        "x": 46.73085575096597,
+        "y": 0,
+        "z": 44.73462933695069
+      }
+    },
+    {
+      "id": "pump",
+      "tick": 3204,
+      "from": {
+        "mask": 4,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [
+        "p-2_-2_46_47",
+        "p-2_-2_45_46",
+        "p-2_-2_47_48",
+        "p-2_-2_40_47",
+        "p-2_-2_39_46",
+        "p-2_-2_39_40"
+      ],
+      "closed": [],
+      "at": {
+        "x": 46.73085001343185,
+        "y": 0,
+        "z": 37.82734538632985
+      }
+    },
+    {
+      "id": "pump",
+      "tick": 3352,
+      "from": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [
+        "p-2_-2_46_47",
+        "p-2_-2_45_46",
+        "p-2_-2_47_48",
+        "p-2_-2_40_47",
+        "p-2_-2_39_46",
+        "p-2_-2_39_40"
+      ],
+      "at": {
+        "x": 46.73085001343185,
+        "y": 0,
+        "z": 37.82734538632985
+      }
+    },
+    {
+      "id": "LADDER",
+      "tick": 4759,
+      "from": {
+        "mask": 4,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 53.551,
+        "y": -5,
+        "z": 75.56000000000002
+      }
+    },
+    {
+      "id": "death",
+      "tick": 5015,
+      "from": {
+        "mask": 4,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 51.962207746008,
+        "y": -5,
+        "z": 73.21427473524885
+      }
+    },
+    {
+      "id": "respawn",
+      "tick": 5071,
+      "from": {
+        "mask": 4,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 46.730850000000004,
+        "y": 0,
+        "z": 73.882
+      }
+    },
+    {
+      "id": "pump",
+      "tick": 5996,
+      "from": {
+        "mask": 4,
+        "tide": 1,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [
+        "p-2_-2_46_47",
+        "p-2_-2_45_46",
+        "p-2_-2_47_48",
+        "p-2_-2_40_47",
+        "p-2_-2_39_46",
+        "p-2_-2_39_40"
+      ],
+      "closed": [],
+      "at": {
+        "x": 46.73084217294248,
+        "y": 0,
+        "z": 37.863605580321654
+      }
+    },
+    {
+      "id": "ELEVATOR",
+      "tick": 7536,
+      "from": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 67.34899999999999,
+        "y": 5,
+        "z": 7.436999999999999
+      }
+    },
+    {
+      "id": "ELEVATOR",
+      "tick": 7938,
+      "from": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 67.34899999999999,
+        "y": 0,
+        "z": 7.436999999999999
+      }
+    },
+    {
+      "id": "call",
+      "tick": 12488,
+      "from": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 67.33542422829241,
+        "y": 5,
+        "z": 7.4446406252385495
+      }
+    },
+    {
+      "id": "ELEVATOR",
+      "tick": 12733,
+      "from": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 67.34899999999999,
+        "y": 0,
+        "z": 7.436999999999999
+      }
+    },
+    {
+      "id": "ELEVATOR",
+      "tick": 17334,
+      "from": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 0,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 67.34899999999999,
+        "y": 5,
+        "z": 7.436999999999999
+      }
+    },
+    {
+      "id": "bridge",
+      "tick": 23032,
+      "from": {
+        "mask": 4,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 6,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [
+        "span/w",
+        "span/e"
+      ],
+      "closed": [],
+      "at": {
+        "x": 36.05499770942456,
+        "y": 5,
+        "z": 49.23077370797154
+      }
+    },
+    {
+      "id": "seal",
+      "tick": 24039,
+      "from": {
+        "mask": 6,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 46.73056862179395,
+        "y": 5,
+        "z": 16.78945052638134
+      }
+    },
+    {
+      "id": "echo0",
+      "tick": 25500,
+      "from": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 0,
+        "finished": false
+      },
+      "to": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 1,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 15.43709134796521,
+        "y": 5,
+        "z": 49.22561899565497
+      }
+    },
+    {
+      "id": "echo1",
+      "tick": 27202,
+      "from": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 1,
+        "finished": false
+      },
+      "to": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 3,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 4.962922750426132,
+        "y": 0,
+        "z": 5.656418814932614
+      }
+    },
+    {
+      "id": "LADDER",
+      "tick": 30228,
+      "from": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 3,
+        "finished": false
+      },
+      "to": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 3,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 53.551,
+        "y": -5,
+        "z": 75.56000000000002
+      }
+    },
+    {
+      "id": "echo2",
+      "tick": 30619,
+      "from": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 3,
+        "finished": false
+      },
+      "to": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 7,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 70.47514947669072,
+        "y": -5,
+        "z": 73.88066692526895
+      }
+    },
+    {
+      "id": "LADDER",
+      "tick": 31245,
+      "from": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 7,
+        "finished": false
+      },
+      "to": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 7,
+        "finished": false
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 53.551,
+        "y": 0,
+        "z": 75.56000000000002
+      }
+    },
+    {
+      "id": "beacon",
+      "tick": 34344,
+      "from": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 7,
+        "finished": false
+      },
+      "to": {
+        "mask": 7,
+        "tide": 0,
+        "lift": 1,
+        "cp": true,
+        "echoes": 7,
+        "finished": true
+      },
+      "opened": [],
+      "closed": [],
+      "at": {
+        "x": 46.73028911847629,
+        "y": 10,
+        "z": 27.161567696994517
+      }
+    }
+  ],
+  "physical": {
+    "body": "32@0#13",
+    "latch": "p0_0_25_32",
+    "latched": {
+      "mask": 3,
+      "lift": 0,
+      "tide": 0
+    },
+    "blocked": {
+      "first": {
+        "tick": 647,
+        "open": {
+          "x": 46.730165533063776,
+          "y": 0,
+          "z": 43.97490082281326
+        },
+        "closed": {
+          "x": 46.730165533063776,
+          "y": 0,
+          "z": 44.027678578081165
+        }
+      },
+      "ticks": 777,
+      "maxSeparation": 6.1446,
+      "error": 6.1627,
+      "end": {
+        "x": 46.73084217294248,
+        "y": 0,
+        "z": 44.00823414192983
+      },
+      "deaths": 0
+    },
+    "bypass": {
+      "first": null,
+      "ticks": 1716,
+      "maxSeparation": 0,
+      "error": 0.0003,
+      "end": {
+        "x": 46.730901858153665,
+        "y": 0,
+        "z": 37.84520294162089
+      },
+      "deaths": 0
+    },
+    "seconds": 10.4333
+  },
+  "guide": {
+    "seed": "surge-1m8t0br",
+    "withCheckpoint": 1772,
+    "states": 886,
+    "wins": 886,
+    "max": 36,
+    "start": 29,
+    "hash": "c1e5534a",
+    "mislocated": 0,
+    "stuck": 0,
+    "trace": [
+      {
+        "from": "0@0/0/1",
+        "action": "-p0_0_0_7",
+        "to": "7@0/0/1"
+      },
+      {
+        "from": "7@0/0/1",
+        "action": "-p0_0_7_14",
+        "to": "14@0/0/1"
+      },
+      {
+        "from": "14@0/0/1",
+        "action": "-p0_0_14_21",
+        "to": "21@0/0/1"
+      },
+      {
+        "from": "21@0/0/1",
+        "action": "-p0_0_21_22",
+        "to": "22@0/0/1"
+      },
+      {
+        "from": "22@0/0/1",
+        "action": "-p0_0_22_23",
+        "to": "23@0/0/1"
+      },
+      {
+        "from": "23@0/0/1",
+        "action": "+p0_0_16_23",
+        "to": "16@0/0/1"
+      },
+      {
+        "from": "16@0/0/1",
+        "action": "+p0_0_9_16",
+        "to": "9@0/0/1"
+      },
+      {
+        "from": "9@0/0/1",
+        "action": "+p0_1_9_16",
+        "to": "16@1/0/1"
+      },
+      {
+        "from": "16@1/0/1",
+        "action": "+p1_2_16_23",
+        "to": "23@2/0/1"
+      },
+      {
+        "from": "23@2/0/1",
+        "action": "+p2_0_23_24",
+        "to": "24@0/0/1"
+      },
+      {
+        "from": "24@0/0/1",
+        "action": "-p0_0_17_24",
+        "to": "17@0/0/1"
+      },
+      {
+        "from": "17@0/0/1",
+        "action": "-p0_0_17_18",
+        "to": "18@0/0/1"
+      },
+      {
+        "from": "18@0/0/1",
+        "action": "-p0_0_18_25",
+        "to": "25@0/0/1"
+      },
+      {
+        "from": "25@0/0/1",
+        "action": "!pump",
+        "to": "25@0/0/0"
+      },
+      {
+        "from": "25@0/0/0",
+        "action": "+p0_0_18_25",
+        "to": "18@0/0/0"
+      },
+      {
+        "from": "18@0/0/0",
+        "action": "+p0_0_17_18",
+        "to": "17@0/0/0"
+      },
+      {
+        "from": "17@0/0/0",
+        "action": "+p0_0_17_24",
+        "to": "24@0/0/0"
+      },
+      {
+        "from": "24@0/0/0",
+        "action": "+p0_0_24_31",
+        "to": "31@0/0/0"
+      },
+      {
+        "from": "31@0/0/0",
+        "action": "+p0_0_31_32",
+        "to": "32@0/0/0"
+      },
+      {
+        "from": "32@0/0/0",
+        "action": "+p0_0_32_39",
+        "to": "39@0/0/0"
+      },
+      {
+        "from": "39@0/0/0",
+        "action": "+p0_0_39_40",
+        "to": "40@0/0/0"
+      },
+      {
+        "from": "40@0/0/0",
+        "action": "+vFLIGHT-40",
+        "to": "40@2/0/0"
+      },
+      {
+        "from": "40@2/0/0",
+        "action": "+p2_2_33_40",
+        "to": "33@2/0/0"
+      },
+      {
+        "from": "33@2/0/0",
+        "action": "+p2_2_32_33",
+        "to": "32@2/0/0"
+      },
+      {
+        "from": "32@2/0/0",
+        "action": "+p2_2_31_32",
+        "to": "31@2/0/0"
+      },
+      {
+        "from": "31@2/0/0",
+        "action": "!bridge",
+        "to": "31@2/2/0"
+      },
+      {
+        "from": "31@2/2/0",
+        "action": "+span/w",
+        "to": "span/2/0"
+      },
+      {
+        "from": "span/2/0",
+        "action": "+span/e",
+        "to": "17@2/2/0"
+      },
+      {
+        "from": "17@2/2/0",
+        "action": "+p2_2_10_17",
+        "to": "10@2/2/0"
+      },
+      {
+        "from": "10@2/2/0",
+        "action": "+p2_2_10_11",
+        "to": "11@2/2/0"
+      },
+      {
+        "from": "11@2/2/0",
+        "action": "!seal",
+        "to": "11@2/3/0"
+      },
+      {
+        "from": "11@2/3/0",
+        "action": "-p2_2_10_11",
+        "to": "10@2/3/0"
+      },
+      {
+        "from": "10@2/3/0",
+        "action": "+vCORE-10",
+        "to": "10@4/3/0"
+      },
+      {
+        "from": "10@4/3/0",
+        "action": "+p4_4_10_11",
+        "to": "11@4/3/0"
+      },
+      {
+        "from": "11@4/3/0",
+        "action": "+p4_4_11_18",
+        "to": "18@4/3/0"
+      },
+      {
+        "from": "18@4/3/0",
+        "action": "beacon",
+        "to": "win"
+      }
+    ],
+    "examples": [],
+    "misclassified": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "tidemark-pcg",
+  "version": "4.1.0",
+  "private": true,
+  "type": "module",
+  "description": "潮痕 | deterministic vertical exploration sandbox",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "generate": "tsx scripts/generate.ts",
+    "survey": "tsx scripts/survey.ts",
+    "report": "tsx scripts/report.ts",
+    "build": "node scripts/build.mjs",
+    "smoke": "node --import tsx tests/browser.mjs",
+    "test:crossing": "node --import tsx scripts/crossing.mjs",
+    "test:report": "node tests/report.mjs",
+    "test:guide": "tsx scripts/check-guide.ts",
+    "compare:runs": "node scripts/reproduce.mjs",
+    "bundle": "node scripts/package.mjs",
+    "verify:bundle": "node scripts/package.mjs --verify"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/three": "^0.180.0",
+    "esbuild": "^0.28.2",
+    "meshoptimizer": "^0.22.0",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.2",
+    "sharp": "^0.34.5",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

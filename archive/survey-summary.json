@@ -1,0 +1,229 @@
+{
+  "total": 1000,
+  "holdout": 128,
+  "threads": 5,
+  "elapsed": 140.698,
+  "main": {
+    "n": 1000,
+    "hard": 1000,
+    "fullyQualified": 608,
+    "complete": 1000,
+    "zeroLocks": 1000,
+    "tests": 212147,
+    "motionFailures": 0,
+    "observed": {},
+    "sideWitnesses": 1000,
+    "sideCompletions": 1000,
+    "sideMiss": {},
+    "alternating": 75,
+    "rhythm": [
+      -0.4495,
+      -0.1971,
+      0.016
+    ],
+    "boundaries": 300884,
+    "crossings": 186409,
+    "adjusted": 694,
+    "galleries": 700,
+    "loggias": 823,
+    "protocols": {
+      "fuse": 609,
+      "relay": 197,
+      "pressure": 194
+    },
+    "coreTypes": {
+      "FLIGHT": 1410,
+      "LADDER": 1301,
+      "LIFT": 1000,
+      "CORE": 1000,
+      "FacadeStair": 239
+    },
+    "graph": 1000,
+    "events": 1000,
+    "traces": 1000,
+    "skylines": 1000,
+    "walks": 855,
+    "family": {
+      "mesh/open/nested": 342,
+      "mesh/open/simple": 336,
+      "fork/open/nested": 188,
+      "fork/open/simple": 125,
+      "fork/spine/nested": 6,
+      "mesh/spine/nested": 2,
+      "chain/open/nested": 1
+    },
+    "motifs": {
+      "steps": 271,
+      "citadel": 266,
+      "bowl": 243,
+      "twins": 220
+    },
+    "patterns": {
+      "pilgrim": 265,
+      "braid": 251,
+      "brachiate": 248,
+      "hub": 236
+    },
+    "alternatives": {
+      "1": 90,
+      "2": 401,
+      "3": 509
+    },
+    "nearestDistance": [
+      0.36,
+      0.4615,
+      0.5455
+    ],
+    "pairwiseDistance": [
+      0.5926,
+      0.7353,
+      0.8571
+    ],
+    "length": [
+      16,
+      27,
+      41
+    ],
+    "seconds": [
+      52.2778,
+      85.7222,
+      125.4444
+    ],
+    "quality": [
+      0.4519,
+      0.5457,
+      0.6296
+    ],
+    "Q": {
+      "framing": [
+        0.3894,
+        0.4541,
+        0.5155
+      ],
+      "pacing": [
+        0.3495,
+        0.4609,
+        0.6461
+      ],
+      "loop": [
+        0.5513,
+        0.789,
+        0.8813
+      ]
+    },
+    "dual": 598,
+    "roomRoof": 1000,
+    "gaps": 412
+  },
+  "reserve": {
+    "n": 128,
+    "hard": 128,
+    "fullyQualified": 88,
+    "complete": 128,
+    "zeroLocks": 128,
+    "tests": 26485,
+    "motionFailures": 0,
+    "observed": {},
+    "sideWitnesses": 128,
+    "sideCompletions": 128,
+    "sideMiss": {},
+    "alternating": 8,
+    "rhythm": [
+      -0.4828,
+      -0.2022,
+      0.0007
+    ],
+    "boundaries": 37848,
+    "crossings": 23259,
+    "adjusted": 84,
+    "galleries": 85,
+    "loggias": 107,
+    "protocols": {
+      "fuse": 77,
+      "pressure": 27,
+      "relay": 24
+    },
+    "coreTypes": {
+      "LADDER": 173,
+      "FLIGHT": 171,
+      "CORE": 128,
+      "LIFT": 128,
+      "FacadeStair": 29
+    },
+    "graph": 128,
+    "events": 128,
+    "traces": 128,
+    "skylines": 128,
+    "walks": 126,
+    "family": {
+      "mesh/open/nested": 42,
+      "mesh/open/simple": 39,
+      "fork/open/nested": 27,
+      "fork/open/simple": 18,
+      "fork/spine/simple": 1,
+      "mesh/spine/nested": 1
+    },
+    "motifs": {
+      "bowl": 37,
+      "steps": 37,
+      "citadel": 31,
+      "twins": 23
+    },
+    "patterns": {
+      "pilgrim": 39,
+      "braid": 32,
+      "brachiate": 31,
+      "hub": 26
+    },
+    "alternatives": {
+      "1": 9,
+      "2": 61,
+      "3": 58
+    },
+    "nearestDistance": [
+      0.4,
+      0.5128,
+      0.587
+    ],
+    "pairwiseDistance": [
+      0.5806,
+      0.7273,
+      0.85
+    ],
+    "length": [
+      16,
+      28,
+      40
+    ],
+    "seconds": [
+      49.3222,
+      87.3556,
+      124.9667
+    ],
+    "quality": [
+      0.4482,
+      0.5534,
+      0.6147
+    ],
+    "Q": {
+      "framing": [
+        0.3856,
+        0.4643,
+        0.5129
+      ],
+      "pacing": [
+        0.3379,
+        0.4684,
+        0.6441
+      ],
+      "loop": [
+        0.5671,
+        0.7756,
+        0.8716
+      ]
+    },
+    "dual": 77,
+    "roomRoof": 128,
+    "gaps": 53
+  }
+}

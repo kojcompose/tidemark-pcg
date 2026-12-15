@@ -1,0 +1,541 @@
+{
+  "medieval_blocks_03": {
+    "page": "https://polyhaven.com/a/medieval_blocks_03",
+    "color": {
+      "file": "medieval_blocks_03-color.webp",
+      "width": 1536,
+      "sha256": "295f3a03f749019d24fb4074be452634dcdd2546f2d678dfada6a91d9b731e21",
+      "means": [
+        119,
+        106,
+        88
+      ]
+    },
+    "normal": {
+      "file": "medieval_blocks_03-normal.jpg",
+      "width": 1536,
+      "sha256": "c130edfdf2c303b7c11949912674e7daef18dd69a8287805d1d4e6cae1f89fb3",
+      "means": [
+        128,
+        127,
+        233
+      ]
+    },
+    "orm": {
+      "file": "medieval_blocks_03-orm.webp",
+      "width": 512,
+      "sha256": "711a8f0a86a57ffe1d70a3d4c6e91c2f1b3ddb7c5fb96c3147584bd6254ae31c",
+      "means": [
+        250,
+        239,
+        1
+      ]
+    }
+  },
+  "rock_wall_08": {
+    "page": "https://polyhaven.com/a/rock_wall_08",
+    "color": {
+      "file": "rock_wall_08-color.webp",
+      "width": 1536,
+      "sha256": "75423f7d57750976f99559a07f21c2af2b3c591529d77c06555a23da4d0584da",
+      "means": [
+        81,
+        75,
+        66
+      ]
+    },
+    "normal": {
+      "file": "rock_wall_08-normal.jpg",
+      "width": 1536,
+      "sha256": "8babb860cd18510baa9c4177668206f25ad376f6b0b7c27dab064315d4ce5abe",
+      "means": [
+        127,
+        131,
+        232
+      ]
+    },
+    "orm": {
+      "file": "rock_wall_08-orm.webp",
+      "width": 512,
+      "sha256": "2cfd5df4acb025e054833dbdef462e33f2918af2345291573ad63d6aae3e1a71",
+      "means": [
+        217,
+        214,
+        2
+      ]
+    }
+  },
+  "monastery_stone_floor": {
+    "page": "https://polyhaven.com/a/monastery_stone_floor",
+    "color": {
+      "file": "monastery_stone_floor-color.webp",
+      "width": 1536,
+      "sha256": "cf3ecb02a1894172f48b95238d51b1c7fc676065061e57d055c960767e966a0a",
+      "means": [
+        102,
+        86,
+        71
+      ]
+    },
+    "normal": {
+      "file": "monastery_stone_floor-normal.jpg",
+      "width": 1536,
+      "sha256": "6debe6702d2729db02717858b6ecd5adcbac13a6b93c1bea457853028520c9b8",
+      "means": [
+        128,
+        128,
+        244
+      ]
+    },
+    "orm": {
+      "file": "monastery_stone_floor-orm.webp",
+      "width": 512,
+      "sha256": "a7e7bd6e3b6a52da7d44ad1560f91124b88f99a7f9a849333c173a3c4b538cde",
+      "means": [
+        231,
+        213,
+        2
+      ]
+    }
+  },
+  "stone_pavers": {
+    "page": "https://polyhaven.com/a/stone_pavers",
+    "color": {
+      "file": "stone_pavers-color.webp",
+      "width": 1536,
+      "sha256": "394735b9bf5e883c97f588692bac6b54ad4309faa2831ede64d54d7c02e7854d",
+      "means": [
+        100,
+        87,
+        75
+      ]
+    },
+    "normal": {
+      "file": "stone_pavers-normal.jpg",
+      "width": 1536,
+      "sha256": "716583f76fa030db23287e035934d49b708f9bf62e8edb4482dc5f424d979170",
+      "means": [
+        127,
+        128,
+        251
+      ]
+    },
+    "orm": {
+      "file": "stone_pavers-orm.webp",
+      "width": 512,
+      "sha256": "881ea576d202a1e20d0d93cf4793f2f3695247fdd6a946d96831c2bbdbe20f57",
+      "means": [
+        226,
+        230,
+        1
+      ]
+    }
+  },
+  "planks_brown_10": {
+    "page": "https://polyhaven.com/a/planks_brown_10",
+    "color": {
+      "file": "planks_brown_10-color.webp",
+      "width": 768,
+      "sha256": "a8ce20b92af65be1d241fcc4388b9253a4d50d445ad1a7de01bce1f85cccddff",
+      "means": [
+        117,
+        101,
+        81
+      ]
+    },
+    "normal": {
+      "file": "planks_brown_10-normal.jpg",
+      "width": 768,
+      "sha256": "56ea43a5d957e48cb2e211b5ebdc71b0313887ed987480d898d5ff2bd421d532",
+      "means": [
+        112,
+        121,
+        249
+      ]
+    },
+    "orm": {
+      "file": "planks_brown_10-orm.webp",
+      "width": 512,
+      "sha256": "e1699e5243fca785691ccf4e3d5c0d17e0ab1802044a4fda3ad0c2d052f11ffe",
+      "means": [
+        235,
+        236,
+        2
+      ]
+    }
+  },
+  "roof_slates_02": {
+    "page": "https://polyhaven.com/a/roof_slates_02",
+    "color": {
+      "file": "roof_slates_02-color.webp",
+      "width": 768,
+      "sha256": "026351756520443c9f090216b0546677640689ade90be415af6a2487d9118a3d",
+      "means": [
+        144,
+        134,
+        117
+      ]
+    },
+    "normal": {
+      "file": "roof_slates_02-normal.jpg",
+      "width": 768,
+      "sha256": "5b22196190fd47fc7e4b32e143f6d82a82e4689433917b553a4d33671d86cb9c",
+      "means": [
+        129,
+        125,
+        245
+      ]
+    },
+    "orm": {
+      "file": "roof_slates_02-orm.webp",
+      "width": 512,
+      "sha256": "91e377f6fdc871d90b179ad9673eaa55fe0fe9bb839318f97f4abc3534b3ff53",
+      "means": [
+        176,
+        216,
+        4
+      ]
+    }
+  },
+  "worn_rock_natural_01": {
+    "page": "https://polyhaven.com/a/worn_rock_natural_01",
+    "color": {
+      "file": "worn_rock_natural_01-color.webp",
+      "width": 768,
+      "sha256": "77f339e37933f5979ef085e2b3d08bb81e57666bca3519832dd169a2463e6b82",
+      "means": [
+        168,
+        143,
+        105
+      ]
+    },
+    "normal": {
+      "file": "worn_rock_natural_01-normal.jpg",
+      "width": 768,
+      "sha256": "735d67e623d5cc4187a0142ffa84ef8aed814fecd29f5fa11853b4d354db474e",
+      "means": [
+        126,
+        126,
+        246
+      ]
+    },
+    "orm": {
+      "file": "worn_rock_natural_01-orm.webp",
+      "width": 512,
+      "sha256": "6a227be9d61fa1f11d76e0d9ceb63edccb9b7af52ee55f4964a670729b578b00",
+      "means": [
+        246,
+        217,
+        1
+      ]
+    }
+  },
+  "metal_plate_02": {
+    "page": "https://polyhaven.com/a/metal_plate_02",
+    "color": {
+      "file": "metal_plate_02-color.webp",
+      "width": 768,
+      "sha256": "e27bddaab1a78c0f341e4c2a976196c4aed8f1fc6261ac032bafd824849776c0",
+      "means": [
+        84,
+        73,
+        61
+      ]
+    },
+    "normal": {
+      "file": "metal_plate_02-normal.jpg",
+      "width": 768,
+      "sha256": "9adc69259c292b3f47e4a1c8a2fda2cbd75651fc086ec2fbdd5d2207dbbdcdbd",
+      "means": [
+        128,
+        128,
+        254
+      ]
+    },
+    "orm": {
+      "file": "metal_plate_02-orm.webp",
+      "width": 512,
+      "sha256": "edbcc8d503f3ba781f32cd2df59bc610c6b91140ed3f2cf0490058e6b6f7c10f",
+      "means": [
+        243,
+        168,
+        232
+      ]
+    }
+  },
+  "rock_face": {
+    "page": "https://polyhaven.com/a/rock_face",
+    "color": {
+      "file": "rock_face-color.webp",
+      "width": 768,
+      "sha256": "d2c10da928b0c06fce33e823fe1972280a2ca618d9962e51dd395a098fcf0420",
+      "means": [
+        97,
+        70,
+        49
+      ]
+    },
+    "normal": {
+      "file": "rock_face-normal.jpg",
+      "width": 768,
+      "sha256": "b146e7631b8c16685a7aee2c2a0ca1d3d401657275130a4eb8dc1e202f923193",
+      "means": [
+        127,
+        127,
+        246
+      ]
+    },
+    "orm": {
+      "file": "rock_face-orm.webp",
+      "width": 512,
+      "sha256": "fa1278299461bee0b48d0c991bc8db4f0c3c362a392f05f18c3350411742e172",
+      "means": [
+        247,
+        213,
+        1
+      ]
+    }
+  },
+  "mossy_rock": {
+    "page": "https://polyhaven.com/a/mossy_rock",
+    "color": {
+      "file": "mossy_rock-color.webp",
+      "width": 768,
+      "sha256": "54989c70dfac685a1d5bd53a363c7641a50527e23eb9a0b4572ae065884959b4",
+      "means": [
+        108,
+        107,
+        87
+      ]
+    },
+    "normal": {
+      "file": "mossy_rock-normal.jpg",
+      "width": 768,
+      "sha256": "d6413b5ebcb8f39fee599afaa658fca2033e63d6122e8defeb123c280f143191",
+      "means": [
+        133,
+        133,
+        246
+      ]
+    },
+    "orm": {
+      "file": "mossy_rock-orm.webp",
+      "width": 512,
+      "sha256": "61cc7c6b7c93ed125edaa0fd4a6b393898f98029d2e35691f82b56bfc0f2fb35",
+      "means": [
+        217,
+        206,
+        3
+      ]
+    }
+  },
+  "qwantani_late_afternoon_puresky": {
+    "page": "https://polyhaven.com/a/qwantani_late_afternoon_puresky",
+    "hdri": {
+      "file": "atmosphere.hdr",
+      "sha256": "d1c4d610811b7b94328d67fa48fc107078af21318197e5b937310c825d72074d",
+      "u": 0.600341796875,
+      "v": 0.60595703125,
+      "max": 138266.0605921875,
+      "mean": 0.44734673195285946
+    }
+  },
+  "bark_brown_02": {
+    "page": "https://polyhaven.com/a/bark_brown_02",
+    "color": {
+      "file": "bark_brown_02-color.webp",
+      "width": 768,
+      "sha256": "408aadedc95d6189cfb3271885a5cd524b9dfe7a1603d6b3a931c95c88165470",
+      "means": [
+        95,
+        86,
+        64
+      ]
+    },
+    "normal": {
+      "file": "bark_brown_02-normal.jpg",
+      "width": 768,
+      "sha256": "ec70e0c93e6f6386699145d8fc14150ab84653069798d0b4f2f20d89b16c5411",
+      "means": [
+        128,
+        128,
+        236
+      ]
+    },
+    "orm": {
+      "file": "bark_brown_02-orm.webp",
+      "width": 512,
+      "sha256": "6a757e528efa5f9b1f96f3919a14ce76f8910c93fcf3cc23f4976daf8d86e60e",
+      "means": [
+        150,
+        230,
+        4
+      ]
+    }
+  },
+  "worn_mossy_plasterwall": {
+    "page": "https://polyhaven.com/a/worn_mossy_plasterwall",
+    "color": {
+      "file": "worn_mossy_plasterwall-color.webp",
+      "width": 768,
+      "sha256": "becccb4336bf303427fe2aa5bc603a488ae912798b7ee041406a270eec53cad3",
+      "means": [
+        132,
+        127,
+        115
+      ]
+    },
+    "normal": {
+      "file": "worn_mossy_plasterwall-normal.jpg",
+      "width": 768,
+      "sha256": "8b9e9d4ed677f162b69e5e338707efcb8351d935cc14805b91c22a31e93df8eb",
+      "means": [
+        127,
+        127,
+        251
+      ]
+    },
+    "orm": {
+      "file": "worn_mossy_plasterwall-orm.webp",
+      "width": 512,
+      "sha256": "5e8f331d732fc5300337041955cd1807221c216e93caa0d60f4a03f2f1218f32",
+      "means": [
+        249,
+        218,
+        1
+      ]
+    }
+  },
+  "plaster_brick_01": {
+    "page": "https://polyhaven.com/a/plaster_brick_01",
+    "color": {
+      "file": "plaster_brick_01-color.webp",
+      "width": 768,
+      "sha256": "3a546dd74676c4fe58595f02dc262cbde4b74143b1a66d0a2b4fa37fcb543b50",
+      "means": [
+        109,
+        100,
+        62
+      ]
+    },
+    "normal": {
+      "file": "plaster_brick_01-normal.jpg",
+      "width": 768,
+      "sha256": "b7f59ce8a5fb795ef121c87ea89c9260c2ef75d050e193ad39cbe9e87bad8e64",
+      "means": [
+        122,
+        122,
+        247
+      ]
+    },
+    "orm": {
+      "file": "plaster_brick_01-orm.webp",
+      "width": 512,
+      "sha256": "56477161bbed2de5de0ecf1cf53cd0eb4a2a21823be145810c922b649044d38f",
+      "means": [
+        239,
+        208,
+        8
+      ]
+    }
+  },
+  "rusty_metal_03": {
+    "page": "https://polyhaven.com/a/rusty_metal_03",
+    "color": {
+      "file": "rusty_metal_03-color.webp",
+      "width": 768,
+      "sha256": "e0fcd14325e44cc539f98c498cc0cda655a1671218867623063196e6940a48f3",
+      "means": [
+        131,
+        84,
+        20
+      ]
+    },
+    "normal": {
+      "file": "rusty_metal_03-normal.jpg",
+      "width": 768,
+      "sha256": "790362fb66134fcafc6f53786f3790f929558d767ffb84c37f23674d1fa90db5",
+      "means": [
+        128,
+        127,
+        253
+      ]
+    },
+    "orm": {
+      "file": "rusty_metal_03-orm.webp",
+      "width": 512,
+      "sha256": "0e25a4631c348eed4fa05c294d85f6488870dc47054a584a28ac5647c91df3f4",
+      "means": [
+        235,
+        207,
+        1
+      ]
+    }
+  },
+  "old_stone_wall_02": {
+    "page": "https://polyhaven.com/a/old_stone_wall_02",
+    "color": {
+      "file": "old_stone_wall_02-color.webp",
+      "width": 768,
+      "sha256": "f236a7689d856d4db79d01b4bb89f701c3081b68d2d22c19e3635b0cae13445c",
+      "means": [
+        134,
+        118,
+        98
+      ]
+    },
+    "normal": {
+      "file": "old_stone_wall_02-normal.jpg",
+      "width": 768,
+      "sha256": "2bcb400c9b0865b6ac05853d4c044843faa7fffcf2d64080b673f7b8305541fe",
+      "means": [
+        127,
+        128,
+        245
+      ]
+    },
+    "orm": {
+      "file": "old_stone_wall_02-orm.webp",
+      "width": 512,
+      "sha256": "ef254e3152006817032dd5db873d6a0b0b55b031c627c6616b2b5a5a009b752a",
+      "means": [
+        245,
+        239,
+        1
+      ]
+    }
+  },
+  "forest_leaves_03": {
+    "page": "https://polyhaven.com/a/forest_leaves_03",
+    "color": {
+      "file": "forest_leaves_03-color.webp",
+      "width": 768,
+      "sha256": "3f33c1000c0bede6928c3533c5a48e557cd830136fcebe9d301cdeebb9d5bc7a",
+      "means": [
+        69,
+        54,
+        32
+      ]
+    },
+    "normal": {
+      "file": "forest_leaves_03-normal.jpg",
+      "width": 768,
+      "sha256": "a7997ed4180dcffa42ee5487eaaa09d93e3e524c8042dc6e7d4273040a73cf1f",
+      "means": [
+        126,
+        129,
+        227
+      ]
+    },
+    "orm": {
+      "file": "forest_leaves_03-orm.webp",
+      "width": 512,
+      "sha256": "7770e08baad334803342d380ffdfada62d8105d44dedcc978dfb993043c004b5",
+      "means": [
+        175,
+        201,
+        4
+      ]
+    }
+  }
+}

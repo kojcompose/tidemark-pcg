@@ -1,0 +1,19 @@
+{
+  "node": "v22.15.1",
+  "training": 1000,
+  "retained": 571,
+  "base": 421,
+  "lead": 21,
+  "hopsPerFamily": 22,
+  "returnBasins": [
+    1,
+    3,
+    1
+  ],
+  "elapsedSeconds": 346.391,
+  "finalists": [
+    "surge-1vfd3sl",
+    "surge-1bpjrsu",
+    "surge-1m8t0br"
+  ]
+}

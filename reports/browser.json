@@ -1,0 +1,1077 @@
+{
+  "engine": "158.0.4370.61",
+  "channel": "msedge",
+  "cpu": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+  "viewport": {
+    "width": 1440,
+    "height": 810
+  },
+  "sha256": "bd82e183a1031e26f0144d858f49fd650fe78a20929a5c97fee63f013ffc0887",
+  "errors": [],
+  "warnings": [],
+  "remote": [],
+  "art": [
+    {
+      "file": "images/graybox.webp",
+      "case": 0,
+      "tick": 0,
+      "mode": "home"
+    },
+    {
+      "file": "images/graybox-play.webp",
+      "case": 0,
+      "tick": 70,
+      "mode": "play"
+    },
+    {
+      "file": "images/journal.webp",
+      "case": 0,
+      "tick": 192,
+      "mode": "play"
+    },
+    {
+      "file": "images/case0-home.webp",
+      "case": 0,
+      "tick": 5,
+      "mode": "home"
+    },
+    {
+      "file": "images/case0-walk-0.webp",
+      "case": 0,
+      "tick": 0,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case0-walk-180.webp",
+      "case": 0,
+      "tick": 2376,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case0-walk-438.webp",
+      "case": 0,
+      "tick": 5781,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case0-walk-699.webp",
+      "case": 0,
+      "tick": 9225,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case0-walk-845.webp",
+      "case": 0,
+      "tick": 11152,
+      "mode": "replay"
+    },
+    {
+      "file": "images/dark-room.webp",
+      "case": 0,
+      "tick": 6586,
+      "mode": "replay"
+    },
+    {
+      "file": "images/dark-room-lamp.webp",
+      "case": 0,
+      "tick": 6586,
+      "mode": "replay"
+    },
+    {
+      "file": "images/inspection.webp",
+      "case": 0,
+      "tick": 5,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case0-blue.webp",
+      "case": 0,
+      "tick": 5,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case0-red.webp",
+      "case": 0,
+      "tick": 5,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case0-neutral.webp",
+      "case": 0,
+      "tick": 5,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case0-blue-repeat.webp",
+      "case": 0,
+      "tick": 5,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case1-home.webp",
+      "case": 1,
+      "tick": 0,
+      "mode": "home"
+    },
+    {
+      "file": "images/case1-walk-50.webp",
+      "case": 1,
+      "tick": 312,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case1-walk-100.webp",
+      "case": 1,
+      "tick": 624,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case1-walk-150.webp",
+      "case": 1,
+      "tick": 936,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case1-walk-499.webp",
+      "case": 1,
+      "tick": 3115,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case1-walk-749.webp",
+      "case": 1,
+      "tick": 4676,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case1-blue.webp",
+      "case": 1,
+      "tick": 0,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case1-red.webp",
+      "case": 1,
+      "tick": 0,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case1-neutral.webp",
+      "case": 1,
+      "tick": 0,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case1-blue-repeat.webp",
+      "case": 1,
+      "tick": 0,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case2-home.webp",
+      "case": 2,
+      "tick": 0,
+      "mode": "home"
+    },
+    {
+      "file": "images/case2-walk-100.webp",
+      "case": 2,
+      "tick": 626,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case2-walk-222.webp",
+      "case": 2,
+      "tick": 1389,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case2-walk-499.webp",
+      "case": 2,
+      "tick": 3123,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case2-walk-699.webp",
+      "case": 2,
+      "tick": 4374,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case2-walk-949.webp",
+      "case": 2,
+      "tick": 5939,
+      "mode": "replay"
+    },
+    {
+      "file": "images/case2-blue.webp",
+      "case": 2,
+      "tick": 0,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case2-red.webp",
+      "case": 2,
+      "tick": 0,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case2-neutral.webp",
+      "case": 2,
+      "tick": 0,
+      "mode": "audit"
+    },
+    {
+      "file": "images/case2-blue-repeat.webp",
+      "case": 2,
+      "tick": 0,
+      "mode": "audit"
+    },
+    {
+      "file": "images/workshop.webp",
+      "case": 2,
+      "tick": 0,
+      "mode": "home"
+    },
+    {
+      "file": "images/touch-home.webp",
+      "case": 0,
+      "tick": 0,
+      "mode": "home"
+    },
+    {
+      "file": "images/touch-hud.webp",
+      "case": 0,
+      "tick": 132,
+      "mode": "play"
+    },
+    {
+      "file": "images/phone-home.webp",
+      "case": 0,
+      "tick": 235,
+      "mode": "home"
+    },
+    {
+      "file": "images/phone-hud.webp",
+      "case": 0,
+      "tick": 266,
+      "mode": "play"
+    }
+  ],
+  "clearances": [
+    {
+      "case": "surge-1vfd3sl",
+      "id": "gold",
+      "ticks": 13198,
+      "unique": 25260,
+      "meshes": 2680,
+      "triangles": 2403359,
+      "candidates": 1992730,
+      "tests": 394,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1vfd3sl",
+      "id": 0,
+      "ticks": 12591,
+      "unique": 23762,
+      "meshes": 2680,
+      "triangles": 2403359,
+      "candidates": 1822419,
+      "tests": 0,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1vfd3sl",
+      "id": 1,
+      "ticks": 12597,
+      "unique": 23774,
+      "meshes": 2680,
+      "triangles": 2403359,
+      "candidates": 1808262,
+      "tests": 0,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1vfd3sl",
+      "id": 2,
+      "ticks": 12697,
+      "unique": 23972,
+      "meshes": 2680,
+      "triangles": 2403359,
+      "candidates": 1730014,
+      "tests": 394,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1vfd3sl",
+      "id": "side",
+      "ticks": 41642,
+      "unique": 70378,
+      "meshes": 2680,
+      "triangles": 2403359,
+      "candidates": 4270430,
+      "tests": 796,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1bpjrsu",
+      "id": "gold",
+      "ticks": 6243,
+      "unique": 11512,
+      "meshes": 2858,
+      "triangles": 1839090,
+      "candidates": 365855,
+      "tests": 394,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1bpjrsu",
+      "id": 0,
+      "ticks": 5849,
+      "unique": 10734,
+      "meshes": 2858,
+      "triangles": 1839090,
+      "candidates": 362839,
+      "tests": 390,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1bpjrsu",
+      "id": 1,
+      "ticks": 9238,
+      "unique": 17418,
+      "meshes": 2858,
+      "triangles": 1839090,
+      "candidates": 1211796,
+      "tests": 390,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1bpjrsu",
+      "id": "side",
+      "ticks": 30306,
+      "unique": 51096,
+      "meshes": 2858,
+      "triangles": 1839090,
+      "candidates": 2767304,
+      "tests": 1566,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1m8t0br",
+      "id": "gold",
+      "ticks": 6258,
+      "unique": 11534,
+      "meshes": 2932,
+      "triangles": 2562423,
+      "candidates": 1036001,
+      "tests": 0,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1m8t0br",
+      "id": 0,
+      "ticks": 6030,
+      "unique": 11086,
+      "meshes": 2932,
+      "triangles": 2562423,
+      "candidates": 1144780,
+      "tests": 0,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1m8t0br",
+      "id": 1,
+      "ticks": 6311,
+      "unique": 11638,
+      "meshes": 2932,
+      "triangles": 2562423,
+      "candidates": 528253,
+      "tests": 0,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    },
+    {
+      "case": "surge-1m8t0br",
+      "id": "side",
+      "ticks": 34345,
+      "unique": 56252,
+      "meshes": 2932,
+      "triangles": 2562423,
+      "candidates": 4893371,
+      "tests": 1352,
+      "malformed": 0,
+      "camera": 0,
+      "torso": 0,
+      "incidents": [],
+      "ok": true
+    }
+  ],
+  "routes": [
+    {
+      "i": 0,
+      "seed": "surge-1vfd3sl",
+      "id": "gold",
+      "ticks": 13198,
+      "hash": "016e70d9",
+      "deaths": 0,
+      "events": 16,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 3
+    },
+    {
+      "i": 0,
+      "seed": "surge-1vfd3sl",
+      "id": 0,
+      "ticks": 12591,
+      "hash": "05be384d",
+      "deaths": 0,
+      "events": 18,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 3
+    },
+    {
+      "i": 0,
+      "seed": "surge-1vfd3sl",
+      "id": 1,
+      "ticks": 12597,
+      "hash": "69c10eb4",
+      "deaths": 0,
+      "events": 18,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 3
+    },
+    {
+      "i": 0,
+      "seed": "surge-1vfd3sl",
+      "id": 2,
+      "ticks": 12697,
+      "hash": "52b87d22",
+      "deaths": 0,
+      "events": 18,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 3
+    },
+    {
+      "i": 0,
+      "seed": "surge-1vfd3sl",
+      "id": "side",
+      "ticks": 41642,
+      "hash": "f3d44ab7",
+      "deaths": 1,
+      "events": 67,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 7
+    },
+    {
+      "i": 1,
+      "seed": "surge-1bpjrsu",
+      "id": "gold",
+      "ticks": 6243,
+      "hash": "cebf2576",
+      "deaths": 0,
+      "events": 10,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 3
+    },
+    {
+      "i": 1,
+      "seed": "surge-1bpjrsu",
+      "id": 0,
+      "ticks": 5849,
+      "hash": "9c0e41ad",
+      "deaths": 0,
+      "events": 8,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 3
+    },
+    {
+      "i": 1,
+      "seed": "surge-1bpjrsu",
+      "id": 1,
+      "ticks": 9238,
+      "hash": "fe6f9356",
+      "deaths": 0,
+      "events": 15,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 3
+    },
+    {
+      "i": 1,
+      "seed": "surge-1bpjrsu",
+      "id": "side",
+      "ticks": 30306,
+      "hash": "db57ce7b",
+      "deaths": 1,
+      "events": 58,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 7
+    },
+    {
+      "i": 2,
+      "seed": "surge-1m8t0br",
+      "id": "gold",
+      "ticks": 6258,
+      "hash": "844512ec",
+      "deaths": 0,
+      "events": 9,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 3
+    },
+    {
+      "i": 2,
+      "seed": "surge-1m8t0br",
+      "id": 0,
+      "ticks": 6030,
+      "hash": "37d383d5",
+      "deaths": 0,
+      "events": 11,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 3
+    },
+    {
+      "i": 2,
+      "seed": "surge-1m8t0br",
+      "id": 1,
+      "ticks": 6311,
+      "hash": "be77013d",
+      "deaths": 0,
+      "events": 15,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 3
+    },
+    {
+      "i": 2,
+      "seed": "surge-1m8t0br",
+      "id": "side",
+      "ticks": 34345,
+      "hash": "f01a2c74",
+      "deaths": 1,
+      "events": 62,
+      "maxEndError": 0,
+      "finished": true,
+      "mask": 7
+    }
+  ],
+  "controls": {
+    "lock": true,
+    "travel": 2.754,
+    "reset": 1,
+    "mobileTravel": 3.054,
+    "touch": {
+      "lamp": true,
+      "gray": true,
+      "recall": true
+    }
+  },
+  "light": [
+    {
+      "gene": "surge-1vfd3sl",
+      "variants": [
+        {
+          "pigment": "blue",
+          "path": "images/case0-blue.webp",
+          "eye": [
+            8.328248480000001,
+            1.61,
+            19.9854
+          ],
+          "aim": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            31.726,
+            39.292,
+            53.359
+          ],
+          "regionSHA256": "ce9afee8928a6211fe8cd536d4041c3a8cd754e0052e655051ed36fa0df5569e"
+        },
+        {
+          "pigment": "red",
+          "path": "images/case0-red.webp",
+          "eye": [
+            8.328248480000001,
+            1.61,
+            19.9854
+          ],
+          "aim": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            48.982,
+            39.157,
+            43.424
+          ],
+          "regionSHA256": "e28e37ad89e02cc022928b9d50839dd469134fba2b04be8c177e79ec02244aa1"
+        },
+        {
+          "pigment": "neutral",
+          "path": "images/case0-neutral.webp",
+          "eye": [
+            8.328248480000001,
+            1.61,
+            19.9854
+          ],
+          "aim": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            40.878,
+            46.434,
+            46.463
+          ],
+          "regionSHA256": "6e0000327a7ef7c5204711fa9c03ad0454da3d9b20060cd2d07fafb8733db54c"
+        },
+        {
+          "pigment": "blue",
+          "path": "images/case0-blue-repeat.webp",
+          "eye": [
+            8.328248480000001,
+            1.61,
+            19.9854
+          ],
+          "aim": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            31.726,
+            39.292,
+            53.359
+          ],
+          "regionSHA256": "ce9afee8928a6211fe8cd536d4041c3a8cd754e0052e655051ed36fa0df5569e"
+        }
+      ],
+      "repeatError": 0,
+      "delta": [
+        17.256,
+        -0.135,
+        -9.935
+      ],
+      "probe": "7@0#22",
+      "samples": 45,
+      "roi": [
+        0.2,
+        0.2,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "gene": "surge-1bpjrsu",
+      "variants": [
+        {
+          "pigment": "blue",
+          "path": "images/case1-blue.webp",
+          "eye": [
+            59.518240000000006,
+            1.61,
+            63.194
+          ],
+          "aim": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            31.714,
+            36.656,
+            48.87
+          ],
+          "regionSHA256": "f991768daf67084fc071704962e032fbdd639229c431ea4999816bf8b56c7858"
+        },
+        {
+          "pigment": "red",
+          "path": "images/case1-red.webp",
+          "eye": [
+            59.518240000000006,
+            1.61,
+            63.194
+          ],
+          "aim": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            44.235,
+            36.588,
+            42.175
+          ],
+          "regionSHA256": "51f5526d1c78bec5756e5777c20f448d2c32704321db9fa683b9906ef19b611a"
+        },
+        {
+          "pigment": "neutral",
+          "path": "images/case1-neutral.webp",
+          "eye": [
+            59.518240000000006,
+            1.61,
+            63.194
+          ],
+          "aim": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            37.789,
+            40.835,
+            44.007
+          ],
+          "regionSHA256": "f7dbb754e949f9b4fded4d75fa7a8f5c493cde63511de6aefebc33572bef6454"
+        },
+        {
+          "pigment": "blue",
+          "path": "images/case1-blue-repeat.webp",
+          "eye": [
+            59.518240000000006,
+            1.61,
+            63.194
+          ],
+          "aim": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            31.714,
+            36.656,
+            48.87
+          ],
+          "regionSHA256": "f991768daf67084fc071704962e032fbdd639229c431ea4999816bf8b56c7858"
+        }
+      ],
+      "repeatError": 0,
+      "delta": [
+        12.521,
+        -0.068,
+        -6.695
+      ],
+      "probe": "40@0#19",
+      "samples": 45,
+      "roi": [
+        0.2,
+        0.2,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "gene": "surge-1m8t0br",
+      "variants": [
+        {
+          "pigment": "blue",
+          "path": "images/case2-blue.webp",
+          "eye": [
+            43.18870000000001,
+            11.61,
+            14.307119592550128
+          ],
+          "aim": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            31.544,
+            37.452,
+            51.238
+          ],
+          "regionSHA256": "a303f331c0ee912d360c50d72bbc35192be8224b2ad45760f50eacd85a7b9a78"
+        },
+        {
+          "pigment": "red",
+          "path": "images/case2-red.webp",
+          "eye": [
+            43.18870000000001,
+            11.61,
+            14.307119592550128
+          ],
+          "aim": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            43.483,
+            37.387,
+            43.661
+          ],
+          "regionSHA256": "a977a95cf6af388ee332f5d9e5038b92e3953f877e72e59b780fd2656b60eb4a"
+        },
+        {
+          "pigment": "neutral",
+          "path": "images/case2-neutral.webp",
+          "eye": [
+            43.18870000000001,
+            11.61,
+            14.307119592550128
+          ],
+          "aim": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            37.403,
+            41.758,
+            45.899
+          ],
+          "regionSHA256": "e12ad4b1cdc53f0f98ed94ec519da3daf2a3309f2f24a6879e72e6c8eabdb27f"
+        },
+        {
+          "pigment": "blue",
+          "path": "images/case2-blue-repeat.webp",
+          "eye": [
+            43.18870000000001,
+            11.61,
+            14.307119592550128
+          ],
+          "aim": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "ev": 3.298828125,
+          "lock": 3.3,
+          "mean": [
+            31.544,
+            37.452,
+            51.238
+          ],
+          "regionSHA256": "a303f331c0ee912d360c50d72bbc35192be8224b2ad45760f50eacd85a7b9a78"
+        }
+      ],
+      "repeatError": 0,
+      "delta": [
+        11.939,
+        -0.065,
+        -7.577
+      ],
+      "probe": "11@4#44",
+      "samples": 45,
+      "roi": [
+        0.2,
+        0.2,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "timing": [
+    {
+      "samples": 120,
+      "mode": "play",
+      "quality": 1,
+      "position": {
+        "x": 6.77435,
+        "y": 5,
+        "z": 69.8734
+      },
+      "p50": 13.3,
+      "p95": 13.4,
+      "p99": 13.4,
+      "interval": 1657.748,
+      "calls": 110,
+      "triangles": 2441331,
+      "geometries": 134,
+      "textures": 102
+    }
+  ],
+  "worker": [
+    {
+      "hash": "ab9d5ac7",
+      "seed": "harbor-exam.1",
+      "workerMs": 9650.4,
+      "validationMs": 455.3,
+      "geometryMs": 627.7
+    },
+    {
+      "hash": "ab9d5ac7",
+      "seed": "harbor-exam.1",
+      "workerMs": 2492.9,
+      "validationMs": 363.4,
+      "geometryMs": 607.3
+    },
+    {
+      "hash": "30bc8b9c",
+      "seed": "surge-1m8t0br",
+      "workerMs": 2550.2,
+      "validationMs": 340.1,
+      "geometryMs": 618.5
+    },
+    {
+      "hash": "9feb1e51",
+      "seed": "perimeter0",
+      "workerMs": 2219.6,
+      "validationMs": 290,
+      "geometryMs": 431.5
+    }
+  ],
+  "checks": [
+    "graybox",
+    "controls",
+    "playback/surge-1vfd3sl",
+    "inspect/0",
+    "playback/surge-1bpjrsu",
+    "inspect/1",
+    "playback/surge-1m8t0br",
+    "inspect/2",
+    "worker",
+    "touch"
+  ],
+  "load": 7879.116,
+  "gpu": {
+    "name": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 Laptop GPU (0x000025E2) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "float": true
+  },
+  "adaptation": {
+    "from": {
+      "exposure": 0.87451171875,
+      "average": 0.22998046875,
+      "target": 0.87451171875
+    },
+    "fromTick": 2230,
+    "toTick": 6586,
+    "curve": [
+      {
+        "ms": 11.6,
+        "exposure": 1.0224609375,
+        "average": 0.01202392578125,
+        "target": 3.69921875
+      },
+      {
+        "ms": 117.2,
+        "exposure": 1.37890625,
+        "average": 0.01202392578125,
+        "target": 3.69921875
+      },
+      {
+        "ms": 288.8,
+        "exposure": 1.8583984375,
+        "average": 0.01202392578125,
+        "target": 3.69921875
+      },
+      {
+        "ms": 614.6,
+        "exposure": 2.486328125,
+        "average": 0.01202392578125,
+        "target": 3.69921875
+      },
+      {
+        "ms": 1210.3,
+        "exposure": 3.12890625,
+        "average": 0.01202392578125,
+        "target": 3.69921875
+      },
+      {
+        "ms": 2289.8,
+        "exposure": 3.51953125,
+        "average": 0.01202392578125,
+        "target": 3.69921875
+      }
+    ]
+  }
+}

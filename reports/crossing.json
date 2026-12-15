@@ -1,0 +1,255 @@
+{
+  "game": "bd82e183a1031e26f0144d858f49fd650fe78a20929a5c97fee63f013ffc0887",
+  "viewport": {
+    "width": 1440,
+    "height": 810
+  },
+  "verified": [
+    {
+      "id": "surge-1vfd3sl",
+      "core": "vFLIGHT-7",
+      "route": "gold",
+      "center": {
+        "x": 4.312844499999999,
+        "y": 0,
+        "z": 16.4957
+      },
+      "thickness": 0.3,
+      "clearance": 3.523316,
+      "rise": 3.833853,
+      "horizontal": 0.02282,
+      "positions": [
+        {
+          "tick": 4781,
+          "position": {
+            "x": 4.3159736659863555,
+            "y": 0,
+            "z": 16.504692605851
+          },
+          "error": 0.00952148306524005,
+          "href": "?case=1&route=gold&tick=4781",
+          "eye": [
+            4.3159736659863555,
+            1.6123279928187466,
+            16.504692605851
+          ],
+          "aim": [
+            0,
+            0.0007114993479048623,
+            0,
+            0.9999997468843068
+          ],
+          "images": [
+            {
+              "kind": "lit",
+              "file": "images/stair-0-0-lit.webp",
+              "sha256": "8067883175d9b3cb7572ecb3effc1bf4638a4e0fe93d93fea8bd428584fbc2fd"
+            },
+            {
+              "kind": "gray",
+              "file": "images/stair-0-0-gray.webp",
+              "sha256": "f8a2e97193a3c4001e5d1de0475b0ab1481375d329e47f100ec93fc552840cac"
+            }
+          ]
+        },
+        {
+          "tick": 9362,
+          "position": {
+            "x": 4.296397835493121,
+            "y": 3.8338530496769616,
+            "z": 16.492964254863406
+          },
+          "error": 0.016672644506922154,
+          "href": "?case=1&route=gold&tick=9362",
+          "eye": [
+            4.296397835493121,
+            5.44367476800553,
+            16.492964254863406
+          ],
+          "aim": [
+            0.06270354969168351,
+            0.7046229213362543,
+            -0.06275774851478852,
+            0.7040143951546587
+          ],
+          "images": [
+            {
+              "kind": "lit",
+              "file": "images/stair-0-1-lit.webp",
+              "sha256": "7fa35dccec843e392bd7eb654b11bb72f70273ca9be7528df51bcd8e119f9d75"
+            },
+            {
+              "kind": "gray",
+              "file": "images/stair-0-1-gray.webp",
+              "sha256": "332ac0f0796bb55174a1d376d066a2db97453680e4ff5ee330516e3d839424a5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surge-1bpjrsu",
+      "core": "vFLIGHT-40",
+      "route": "gold",
+      "center": {
+        "x": 56.3905,
+        "y": 0,
+        "z": 55.320955
+      },
+      "thickness": 0.3,
+      "clearance": 3.524017,
+      "rise": 3.813344,
+      "horizontal": 0.025677,
+      "positions": [
+        {
+          "tick": 1022,
+          "position": {
+            "x": 56.4006420658458,
+            "y": 0,
+            "z": 55.322871465152716
+          },
+          "error": 0.010321547282364623,
+          "href": "?case=2&route=gold&tick=1022",
+          "eye": [
+            56.4006420658458,
+            1.6016020947464065,
+            55.322871465152716
+          ],
+          "aim": [
+            0,
+            -0.7067958795121869,
+            0,
+            0.7074175462232996
+          ],
+          "images": [
+            {
+              "kind": "lit",
+              "file": "images/stair-1-0-lit.webp",
+              "sha256": "75fcdfc3414341513ed2acc79629e7ce261919ce88499c6dad2048690644fef7"
+            },
+            {
+              "kind": "gray",
+              "file": "images/stair-1-0-gray.webp",
+              "sha256": "5123c5b54368bafc789cbb20a2cbb8447718bc0d0624b94b418c8b8b3be793cb"
+            }
+          ]
+        },
+        {
+          "tick": 2622,
+          "position": {
+            "x": 56.385614809686665,
+            "y": 3.8133438051497373,
+            "z": 55.343691573674924
+          },
+          "error": 0.02325546961196196,
+          "href": "?case=2&route=gold&tick=2622",
+          "eye": [
+            56.385614809686665,
+            5.4316124093414135,
+            55.343691573674924
+          ],
+          "aim": [
+            0.08637462546791629,
+            -0.0007341450853517396,
+            0.00006364939922228881,
+            0.9962624559095985
+          ],
+          "images": [
+            {
+              "kind": "lit",
+              "file": "images/stair-1-1-lit.webp",
+              "sha256": "d26f16be908d7cdc37ba2971f87d370a03bef432edd44698b39fb43cb6680525"
+            },
+            {
+              "kind": "gray",
+              "file": "images/stair-1-1-gray.webp",
+              "sha256": "0dbc0bd0051441a8c61654451377df5784a565658d6ee469cb4cd8b5032c4002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surge-1m8t0br",
+      "core": "vFLIGHT-40",
+      "route": "side",
+      "center": {
+        "x": 61.14981999999999,
+        "y": 0,
+        "z": 61.9165
+      },
+      "thickness": 0.3,
+      "clearance": 3.525212,
+      "rise": 3.81754,
+      "horizontal": 0.02809,
+      "positions": [
+        {
+          "tick": 20020,
+          "position": {
+            "x": 61.150209509822986,
+            "y": 0,
+            "z": 61.943302317111545
+          },
+          "error": 0.026805147275291655,
+          "href": "?case=3&route=side&tick=20020",
+          "eye": [
+            61.150209509822986,
+            1.607815219642285,
+            61.938344409661674
+          ],
+          "aim": [
+            0,
+            0.9999999994739563,
+            0,
+            -0.000032435893646730235
+          ],
+          "images": [
+            {
+              "kind": "lit",
+              "file": "images/stair-2-0-lit.webp",
+              "sha256": "96eaad63f368def22182a7e4a943e20115e5a7eff275ec574cb3c06903877a0c"
+            },
+            {
+              "kind": "gray",
+              "file": "images/stair-2-0-gray.webp",
+              "sha256": "7f0b0e9e5145146718147bf834ba2de7c536a120364ed2d3d045c9526bd02202"
+            }
+          ]
+        },
+        {
+          "tick": 20436,
+          "position": {
+            "x": 61.13611075134198,
+            "y": 3.8175395904124834,
+            "z": 61.919006229252815
+          },
+          "error": 0.013936451622806458,
+          "href": "?case=3&route=side&tick=20436",
+          "eye": [
+            61.13611075134198,
+            5.430442469942521,
+            61.914048321802944
+          ],
+          "aim": [
+            0.06343677499440986,
+            -0.7039795336001778,
+            0.0633866867947653,
+            0.7045358186689781
+          ],
+          "images": [
+            {
+              "kind": "lit",
+              "file": "images/stair-2-1-lit.webp",
+              "sha256": "49bb476fc9266c584eb5623120c63c0dbd7c5815da1ebc4e9f607176bedf4632"
+            },
+            {
+              "kind": "gray",
+              "file": "images/stair-2-1-gray.webp",
+              "sha256": "3d0d9edc0cdc6c140f5ae4ffe6517c04239a24fb9b80a3d5e601e7d915f48049"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
